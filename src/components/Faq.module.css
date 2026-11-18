@@ -1,0 +1,48 @@
+.list {
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.item {
+  border-top: 1px solid var(--line-strong);
+}
+
+.summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  min-height: 64px;
+  padding-block: var(--s-4);
+  font-size: 1.0625rem;
+  font-weight: 500;
+  line-height: 1.5rem;
+  list-style: none;
+  cursor: pointer;
+  transition: color var(--dur-fast) var(--ease);
+}
+
+.summary::-webkit-details-marker {
+  display: none;
+}
+
+.summary:hover {
+  color: var(--accent);
+}
+
+.icon {
+  flex: none;
+  color: var(--text-3);
+  transition: transform var(--dur-fast) var(--ease);
+}
+
+.item[open] .icon {
+  transform: rotate(45deg);
+}
+
+.answer {
+  max-width: 44rem;
+  padding-bottom: var(--s-6);
+  color: var(--text-2);
+  font-size: 1rem;
+  line-height: 1.625rem;
+}

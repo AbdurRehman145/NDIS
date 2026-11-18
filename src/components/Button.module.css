@@ -1,0 +1,96 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-2);
+  border: 1.5px solid transparent;
+  border-radius: var(--r-control);
+  font-weight: 600;
+  white-space: nowrap;
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    border-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease),
+    transform var(--dur-fast) var(--ease);
+}
+
+.btn:active {
+  transform: scale(0.98);
+}
+
+.lg {
+  height: 48px;
+  padding-inline: var(--s-5);
+  font-size: 1rem;
+}
+
+.md {
+  height: 44px;
+  padding-inline: var(--s-5);
+  font-size: var(--fs-ui);
+}
+
+.sm {
+  height: 40px;
+  padding-inline: var(--s-4);
+  font-size: var(--fs-ui);
+}
+
+/* Coral, the main action everywhere */
+.primary {
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.primary:hover {
+  background: var(--primary-hover);
+}
+
+/* Quiet secondary on white or tinted sections */
+.secondary {
+  background: var(--band);
+  border-color: var(--line-strong);
+  color: var(--text-1);
+}
+
+.secondary:hover {
+  background: var(--raised);
+}
+
+/* Outline on the sky hero */
+.ghost {
+  border-color: rgb(11 57 84 / 0.3);
+  color: var(--harbour);
+}
+
+.ghost:hover {
+  background: rgb(11 57 84 / 0.06);
+}
+
+/* Harbour fill, used on the coral band */
+.dark {
+  background: var(--harbour);
+  color: #fff;
+}
+
+.dark:hover {
+  background: #0e4669;
+}
+
+.dark:focus-visible {
+  outline-color: var(--harbour);
+}
+
+/* White fill on dark bands */
+.light {
+  background: #fff;
+  color: var(--harbour);
+}
+
+.light:hover {
+  background: var(--sky);
+}
+
+.light:focus-visible {
+  outline-color: #fff;
+}

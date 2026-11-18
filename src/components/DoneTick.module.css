@@ -1,0 +1,19 @@
+/* The signature detail as a status chip: a handover tick with a time stamp */
+.tick {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  flex: none;
+  padding: var(--s-1) var(--s-2);
+  border-radius: var(--r-tag);
+  background: var(--done-bg);
+  color: var(--done-fg);
+  font-size: var(--fs-meta);
+  font-weight: 500;
+  line-height: 1rem;
+  white-space: nowrap;
+}
+
+.icon {
+  flex: none;
+}

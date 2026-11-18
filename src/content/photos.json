@@ -1,0 +1,106 @@
+[
+  {
+    "id": "support-coordinator",
+    "file": "support-coordinator.jpg",
+    "ratio": [
+      3,
+      2
+    ],
+    "position": "attention",
+    "alt": "A woman on the phone taking notes at a desk with a laptop and paperwork",
+    "photographer": "Vlada Karpovich",
+    "source": "https://www.pexels.com/photo/8367849/",
+    "focus": "68% 50%"
+  },
+  {
+    "id": "plan-manager",
+    "file": "plan-manager.jpg",
+    "ratio": [
+      3,
+      2
+    ],
+    "position": "centre",
+    "alt": "Hands sorting receipts and invoices beside a laptop",
+    "photographer": "SHVETS production",
+    "source": "https://www.pexels.com/photo/7545311/",
+    "focus": "50% 50%"
+  },
+  {
+    "id": "allied-health",
+    "file": "allied-health.jpg",
+    "ratio": [
+      3,
+      2
+    ],
+    "position": "attention",
+    "alt": "A therapist guiding a woman through an arm exercise in a bright room",
+    "photographer": "Yan Krukau",
+    "source": "https://www.pexels.com/photo/5793700/",
+    "focus": "50% 50%"
+  },
+  {
+    "id": "support-work",
+    "file": "support-work.jpg",
+    "ratio": [
+      3,
+      2
+    ],
+    "position": "attention",
+    "alt": "A man in a wheelchair preparing food at a kitchen bench while a woman looks on",
+    "photographer": "Gustavo Fring",
+    "source": "https://www.pexels.com/photo/7446636/",
+    "focus": "45% 50%"
+  },
+  {
+    "id": "time-together",
+    "file": "time-together.jpg",
+    "ratio": [
+      3,
+      2
+    ],
+    "position": "attention",
+    "alt": "A young man in a wheelchair and a woman playing basketball outdoors",
+    "photographer": "SHVETS production",
+    "source": "https://www.pexels.com/photo/8415919/",
+    "focus": "50% 50%"
+  },
+  {
+    "id": "team-meeting",
+    "file": "team-meeting.jpg",
+    "ratio": [
+      4,
+      3
+    ],
+    "position": "centre",
+    "alt": "A small team talking around a table with laptops in a bright office",
+    "photographer": "Theo Decker",
+    "source": "https://www.pexels.com/photo/5946212/",
+    "focus": "50% 50%"
+  },
+  {
+    "id": "workspace",
+    "file": "workspace.jpg",
+    "ratio": [
+      4,
+      3
+    ],
+    "position": "centre",
+    "alt": "An open planner beside a laptop on a white desk",
+    "photographer": "Karola G (Kaboompics)",
+    "source": "https://www.pexels.com/photo/5908729/",
+    "focus": "50% 50%"
+  },
+  {
+    "id": "headset",
+    "file": "headset.jpg",
+    "ratio": [
+      4,
+      3
+    ],
+    "position": "centre",
+    "alt": "A headset resting on a desk beside a laptop and tablet",
+    "photographer": "Jep Gambardella",
+    "source": "https://www.pexels.com/photo/7690089/",
+    "focus": "50% 50%"
+  }
+]

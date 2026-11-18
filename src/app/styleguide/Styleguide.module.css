@@ -1,0 +1,156 @@
+.page {
+  padding-bottom: var(--section-y);
+}
+
+.block {
+  margin-top: var(--s-16);
+}
+
+.blockTitle {
+  margin-bottom: var(--s-6);
+  padding-bottom: var(--s-3);
+  border-bottom: 1px solid var(--line-strong);
+  color: var(--text-3);
+  font-family: var(--font-sans);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.25rem;
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: var(--s-6);
+}
+
+.swatches li {
+  display: grid;
+  gap: 2px;
+  font-size: var(--fs-small);
+  line-height: 1.25rem;
+}
+
+.swatch {
+  height: 64px;
+  margin-bottom: var(--s-2);
+  border: 1px solid var(--line);
+  border-radius: var(--r-control);
+}
+
+.token {
+  font-weight: 600;
+}
+
+.hex {
+  color: var(--text-2);
+  font-variant-numeric: tabular-nums;
+}
+
+.use {
+  color: var(--text-3);
+}
+
+.type {
+  display: grid;
+}
+
+.type li {
+  display: grid;
+  gap: var(--s-2);
+  align-items: baseline;
+  padding-block: var(--s-5);
+  border-top: 1px solid var(--line);
+}
+
+.typeSpec {
+  color: var(--text-3);
+  font-size: var(--fs-meta);
+  line-height: 1.25rem;
+}
+
+.heroSample,
+.pageSample,
+.h2Sample {
+  color: var(--harbour);
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+
+.heroSample {
+  font-size: var(--fs-h1-hero);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.pageSample {
+  font-size: var(--fs-h1-page);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.h2Sample {
+  font-size: var(--fs-h2);
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+
+.body {
+  font-size: var(--fs-body);
+}
+
+.meta {
+  color: var(--text-3);
+  font-size: var(--fs-meta);
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-4);
+}
+
+.row + .row {
+  margin-top: var(--s-4);
+}
+
+.sky,
+.coral,
+.dark {
+  padding: var(--s-6);
+  border-radius: var(--r-card);
+}
+
+.sky { background: var(--sky); }
+.coral { background: var(--primary); }
+.dark { background: var(--dark-bg); }
+
+.spacer {
+  height: var(--s-6);
+}
+
+.two {
+  display: grid;
+  gap: var(--s-8);
+  align-items: start;
+}
+
+.photos {
+  display: grid;
+  gap: var(--s-8);
+}
+
+@media (min-width: 960px) {
+  .type li {
+    grid-template-columns: 220px 1fr;
+  }
+
+  .two {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .photos {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

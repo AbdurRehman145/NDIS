@@ -1,0 +1,51 @@
+.grid {
+  display: grid;
+  gap: var(--s-6);
+}
+
+.quote {
+  display: grid;
+  align-content: space-between;
+  gap: var(--s-6);
+  padding: var(--s-6);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+}
+
+.quote blockquote {
+  color: var(--text-1);
+  font-size: 1.0625rem;
+  line-height: 1.75rem;
+}
+
+.lead blockquote {
+  font-size: 1.375rem;
+  line-height: 2rem;
+}
+
+.quote figcaption {
+  display: grid;
+  font-size: var(--fs-small);
+  line-height: 1.25rem;
+}
+
+.name {
+  font-weight: 500;
+}
+
+.role {
+  color: var(--text-3);
+}
+
+@media (min-width: 960px) {
+  .grid {
+    grid-template-columns: 1.4fr 1fr;
+    grid-template-rows: auto auto;
+  }
+
+  .lead {
+    grid-row: 1 / span 2;
+    padding: var(--s-10);
+  }
+}

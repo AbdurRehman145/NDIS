@@ -1,0 +1,33 @@
+.wrap {
+  position: relative;
+}
+
+.img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: var(--ratio, auto);
+  object-fit: cover;
+  object-position: var(--focus, 50% 50%);
+  border-radius: var(--r-card);
+  background: var(--band);
+}
+
+/* Offset colour frame in a tile colour, sitting behind the photo */
+.wrap[data-frame] {
+  margin: 0 var(--s-4) var(--s-4) 0;
+}
+
+.wrap[data-frame]::before {
+  content: "";
+  position: absolute;
+  inset: var(--s-4) calc(-1 * var(--s-4)) calc(-1 * var(--s-4)) var(--s-4);
+  border-radius: var(--r-card);
+}
+
+.wrap[data-frame="1"]::before { background: var(--t1); }
+.wrap[data-frame="2"]::before { background: var(--t2); }
+.wrap[data-frame="3"]::before { background: var(--t3); }
+.wrap[data-frame="4"]::before { background: var(--t4); }

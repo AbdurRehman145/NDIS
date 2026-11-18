@@ -1,0 +1,66 @@
+.band {
+  background: var(--dark-bg);
+  color: var(--dark-text-1);
+}
+
+.band .title {
+  color: var(--dark-text-1);
+}
+
+.band .lead {
+  color: var(--dark-text-2);
+}
+
+.cols {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.col {
+  padding: var(--s-7);
+  border-radius: var(--r-card);
+  background: var(--dark-card);
+}
+
+.colTitle {
+  margin-bottom: var(--s-4);
+  color: var(--dark-text-1);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.list {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.list li {
+  display: flex;
+  gap: var(--s-3);
+  color: var(--dark-text-1);
+  font-size: var(--fs-ui);
+  line-height: 1.5rem;
+}
+
+.marker {
+  flex: none;
+  /* centred on the first line: (24px line height - 8px) / 2 */
+  margin-top: var(--s-2);
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+}
+
+.markerDo {
+  background: var(--dark-icon);
+}
+
+.markerStay {
+  background: var(--dark-text-3);
+}
+
+@media (min-width: 800px) {
+  .cols {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

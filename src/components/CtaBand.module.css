@@ -1,0 +1,69 @@
+.section {
+  margin-bottom: var(--section-y);
+}
+
+.spaced {
+  margin-top: var(--section-y);
+}
+
+/* The coral closing band */
+.band {
+  display: grid;
+  gap: var(--s-6);
+  padding: var(--s-10) var(--s-6);
+  border-radius: var(--r-band);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.band .title {
+  max-width: 32rem;
+  color: var(--on-primary);
+}
+
+.text {
+  margin-top: var(--s-3);
+  max-width: 34rem;
+  font-size: var(--fs-lead);
+  line-height: 1.75rem;
+}
+
+.action {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: var(--s-4);
+}
+
+.next {
+  display: grid;
+  gap: var(--s-2);
+  font-size: var(--fs-small);
+  font-weight: 500;
+  line-height: 1.25rem;
+}
+
+.next li {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.next span {
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgb(11 34 51 / 0.12);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+@media (min-width: 960px) {
+  .band {
+    grid-template-columns: 1.4fr 1fr;
+    gap: var(--s-12);
+    padding: var(--s-14) var(--s-16);
+  }
+}

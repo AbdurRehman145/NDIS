@@ -1,0 +1,242 @@
+.figure {
+  position: relative;
+}
+
+.figure[data-remittance] {
+  margin-bottom: var(--s-24);
+}
+
+.window {
+  background: var(--card);
+  color: var(--text-1);
+  border-radius: var(--r-panel);
+  box-shadow: var(--shadow-float);
+  overflow: hidden;
+}
+
+.bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding: var(--s-4) var(--s-5);
+  background: var(--t1);
+}
+
+.title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5rem;
+}
+
+.sub {
+  color: var(--text-2);
+  font-size: var(--fs-meta);
+  line-height: 1rem;
+}
+
+.shift {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  color: var(--text-1);
+  font-size: var(--fs-meta);
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--done-fg);
+}
+
+.progress {
+  padding: var(--s-4) var(--s-5);
+  border-bottom: 1px solid var(--line);
+}
+
+.progressLabel {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: var(--s-2);
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  line-height: 1.25rem;
+}
+
+.pct {
+  color: var(--text-1);
+  font-weight: 600;
+}
+
+.track {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--band);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 4px;
+  background: var(--accent);
+}
+
+.rows {
+  display: grid;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-4);
+  min-height: 60px;
+  padding: var(--s-3) var(--s-5);
+}
+
+.row + .row {
+  border-top: 1px solid var(--line);
+}
+
+.taskCol {
+  min-width: 0;
+}
+
+.task {
+  font-size: var(--fs-ui);
+  font-weight: 500;
+  line-height: 1.25rem;
+}
+
+.meta {
+  margin-top: 2px;
+  color: var(--text-2);
+  font-size: var(--fs-meta);
+  line-height: 1rem;
+}
+
+.status {
+  flex: none;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--s-1) var(--s-2);
+  border-radius: var(--r-tag);
+  font-size: var(--fs-meta);
+  font-weight: 500;
+  line-height: 1rem;
+  white-space: nowrap;
+}
+
+.prog {
+  background: var(--prog-bg);
+  color: var(--prog-fg);
+}
+
+.due {
+  background: var(--due-bg);
+  color: var(--due-fg);
+}
+
+.footer {
+  padding: var(--s-3) var(--s-5);
+  border-top: 1px solid var(--line);
+  background: var(--band);
+  color: var(--text-2);
+  font-size: var(--fs-meta);
+  line-height: 1.25rem;
+}
+
+/* The paper remittance: a real-looking object overlapping the board's edge */
+.remittance {
+  position: absolute;
+  right: var(--s-6);
+  bottom: calc(-1 * var(--s-24) + var(--s-1));
+  width: 216px;
+  transform: rotate(3deg);
+  filter: drop-shadow(0 14px 22px rgb(0 0 0 / 0.16)) drop-shadow(0 1px 2px rgb(0 0 0 / 0.08));
+}
+
+.paper {
+  position: relative;
+  padding: var(--s-4) var(--s-4) var(--s-6);
+  background: #fffefb;
+  border-radius: 4px 4px 0 0;
+  /* Perforated bottom edge */
+  -webkit-mask:
+    radial-gradient(circle at 50% 100%, transparent 3px, #000 3.5px) bottom / 10px 6px repeat-x,
+    linear-gradient(#000 0 0) top / 100% calc(100% - 5px) no-repeat;
+  mask:
+    radial-gradient(circle at 50% 100%, transparent 3px, #000 3.5px) bottom / 10px 6px repeat-x,
+    linear-gradient(#000 0 0) top / 100% calc(100% - 5px) no-repeat;
+}
+
+.remTitle {
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  line-height: 1rem;
+}
+
+.remSub {
+  margin-top: 2px;
+  color: var(--text-3);
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.remAmount {
+  margin-top: var(--s-3);
+  padding-top: var(--s-3);
+  border-top: 1px dashed var(--line-strong);
+  font-size: 1.3125rem;
+  font-weight: 600;
+  line-height: 1.75rem;
+}
+
+.stamp {
+  position: absolute;
+  right: var(--s-4);
+  bottom: var(--s-6);
+  padding-inline: var(--s-2);
+  border: 2px solid #15803d;
+  border-radius: 6px;
+  color: #15803d;
+  font-size: var(--fs-small);
+  font-weight: 700;
+  line-height: 1.5rem;
+  transform: rotate(-10deg);
+}
+
+@media (max-width: 639px) {
+  .row[data-hide-mobile] {
+    display: none;
+  }
+
+  .bar,
+  .progress,
+  .row,
+  .footer {
+    padding-inline: var(--s-4);
+  }
+
+  .shift {
+    display: none;
+  }
+
+
+  .figure[data-remittance] {
+    margin-bottom: var(--s-28);
+  }
+
+  .remittance {
+    right: var(--s-3);
+    bottom: calc(-1 * var(--s-28));
+    width: 200px;
+    transform: rotate(2deg);
+  }
+}

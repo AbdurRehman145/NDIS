@@ -1,0 +1,60 @@
+/* Section layouts shared by every page */
+
+/* A white band to separate sections that hold no cards */
+.band {
+  background: var(--band);
+}
+
+/* Copy beside a visual */
+.split {
+  display: grid;
+  gap: var(--s-12);
+  align-items: center;
+}
+
+.splitCopy {
+  display: grid;
+  justify-items: start;
+  gap: var(--s-5);
+  max-width: 34rem;
+}
+
+.body {
+  color: var(--text-2);
+}
+
+.more {
+  margin-top: var(--s-8);
+}
+
+.faqGrid {
+  display: grid;
+  gap: var(--s-8);
+}
+
+.faqHead {
+  display: grid;
+  justify-items: start;
+  align-content: start;
+  gap: var(--s-4);
+}
+
+@media (min-width: 1024px) {
+  .split {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--s-16);
+  }
+
+  .splitWide {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  }
+
+  .faqGrid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+    gap: var(--s-16);
+  }
+}
+
+.stack > * + * {
+  margin-top: var(--section-y);
+}

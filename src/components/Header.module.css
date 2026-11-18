@@ -1,0 +1,35 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--sky);
+  border-bottom: 1px solid rgb(11 57 84 / 0.08);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.skip {
+  position: absolute;
+  left: var(--s-4);
+  top: var(--s-3);
+  z-index: 30;
+  padding: var(--s-2) var(--s-4);
+  border-radius: var(--r-control);
+  background: var(--harbour);
+  color: #fff;
+  font-size: var(--fs-ui);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-200%);
+}
+
+.skip:focus-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: none;
+}

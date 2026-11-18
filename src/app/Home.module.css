@@ -1,0 +1,112 @@
+/* Hero: sky band, text left, the week board right */
+.hero {
+  padding-top: var(--s-10);
+  padding-bottom: var(--s-16);
+  background: var(--sky);
+  color: var(--harbour);
+}
+
+.heroGrid {
+  display: grid;
+  gap: var(--s-12);
+  align-items: center;
+}
+
+.heroCopy {
+  display: grid;
+  justify-items: start;
+  gap: var(--s-5);
+}
+
+.heroTitle {
+  max-width: 14ch;
+  color: var(--harbour);
+  font-size: var(--fs-h1-hero);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+
+.heroTitle em {
+  font-style: normal;
+  color: var(--accent);
+}
+
+.lede {
+  max-width: 34rem;
+  color: var(--hero-muted);
+  font-size: var(--fs-lead);
+  line-height: 1.8rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  margin-top: var(--s-2);
+}
+
+.heroVisual {
+  min-width: 0;
+}
+
+/* The dark harbour band */
+.dark {
+  background: var(--dark-bg);
+  color: var(--dark-text-1);
+}
+
+.dark :global(.h2) {
+  color: var(--dark-text-1);
+}
+
+.dark :global(.lead) {
+  color: var(--dark-text-2);
+}
+
+.darkMore {
+  margin-top: var(--s-8);
+}
+
+.darkLink {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  color: var(--dark-text-1);
+  font-size: var(--fs-ui);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: rgb(255 255 255 / 0.35);
+  text-underline-offset: 4px;
+  transition: text-decoration-color var(--dur-fast) var(--ease);
+}
+
+.darkLink:hover {
+  text-decoration-color: currentColor;
+}
+
+.darkLink:focus-visible {
+  outline-color: #fff;
+}
+
+.pricingNote {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-3) var(--s-6);
+  margin-top: var(--s-6);
+  color: var(--text-3);
+  font-size: var(--fs-small);
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding-top: var(--s-14);
+    padding-bottom: var(--s-18);
+  }
+
+  .heroGrid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: var(--s-14);
+  }
+}

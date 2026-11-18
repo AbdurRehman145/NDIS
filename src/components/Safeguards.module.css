@@ -1,0 +1,68 @@
+.grid {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.item {
+  display: flex;
+  gap: var(--s-3);
+  padding: var(--s-5);
+  border-radius: 14px;
+  background: var(--band);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  background: var(--t3);
+  color: var(--t3-ink);
+}
+
+.title {
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.5rem;
+}
+
+.text {
+  margin-top: 2px;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  line-height: 1.25rem;
+}
+
+/* On the dark harbour band */
+.grid[data-tone="dark"] .item {
+  background: var(--dark-card);
+}
+
+.grid[data-tone="dark"] .icon {
+  background: rgb(255 255 255 / 0.08);
+  color: var(--dark-icon);
+}
+
+.grid[data-tone="dark"] .title {
+  color: var(--dark-text-1);
+}
+
+.grid[data-tone="dark"] .text {
+  color: var(--dark-text-2);
+}
+
+@media (min-width: 720px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

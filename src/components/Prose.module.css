@@ -1,0 +1,77 @@
+.prose {
+  max-width: 44rem;
+  color: var(--text-1);
+}
+
+.prose > * + * {
+  margin-top: var(--s-4);
+}
+
+.prose h2 {
+  margin-top: var(--s-12);
+  color: var(--harbour);
+  font-size: 1.5rem;
+  line-height: 2rem;
+  scroll-margin-top: calc(72px + var(--s-6));
+}
+
+.prose > h2:first-child {
+  margin-top: 0;
+}
+
+.prose h3 {
+  margin-top: var(--s-8);
+  font-size: var(--fs-h3);
+  line-height: 1.6rem;
+}
+
+.prose h2 + *,
+.prose h3 + * {
+  margin-top: var(--s-3);
+}
+
+.prose p,
+.prose li {
+  color: var(--text-2);
+}
+
+.prose ul {
+  display: grid;
+  gap: var(--s-2);
+  padding-left: var(--s-5);
+}
+
+.prose li::marker {
+  color: var(--primary);
+}
+
+.prose a {
+  color: var(--accent);
+  font-weight: 500;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose strong {
+  color: var(--text-1);
+  font-weight: 600;
+}
+
+.notice {
+  display: flex;
+  gap: var(--s-3);
+  max-width: 44rem;
+  margin-bottom: var(--s-10);
+  padding: var(--s-4) var(--s-5);
+  border-radius: 14px;
+  background: var(--t4);
+  color: var(--text-1);
+  font-size: var(--fs-ui);
+  line-height: 1.5rem;
+}
+
+.notice svg {
+  flex: none;
+  margin-top: 4px;
+  color: var(--t4-ink);
+}

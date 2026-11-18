@@ -1,0 +1,71 @@
+.cards {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.card {
+  padding: var(--s-6);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+}
+
+.badge {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: var(--s-4);
+  border-radius: var(--r-control);
+}
+
+.card[data-tone="1"] { --tone-bg: var(--t1); --tone-ink: var(--t1-ink); }
+.card[data-tone="2"] { --tone-bg: var(--t2); --tone-ink: var(--t2-ink); }
+.card[data-tone="3"] { --tone-bg: var(--t3); --tone-ink: var(--t3-ink); }
+.card[data-tone="4"] { --tone-bg: var(--t4); --tone-ink: var(--t4-ink); }
+
+.badge {
+  background: var(--tone-bg);
+  color: var(--tone-ink);
+}
+
+.title {
+  margin-bottom: var(--s-3);
+  font-size: var(--fs-h3);
+  line-height: 1.5rem;
+}
+
+.tasks {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.tasks li {
+  display: flex;
+  gap: var(--s-2);
+  color: var(--text-2);
+  font-size: var(--fs-ui);
+  line-height: 1.5rem;
+}
+
+.marker {
+  flex: none;
+  /* centred on the first line: (24px line height - 8px) / 2 */
+  margin-top: var(--s-2);
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  background: var(--tone-ink);
+}
+
+@media (min-width: 640px) {
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1080px) {
+  .cards {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}

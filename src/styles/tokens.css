@@ -1,0 +1,120 @@
+/* Design tokens: direction B, "Harbour and coral".
+   Every text colour pair is checked to WCAG AA (4.5:1 or better). */
+
+:root {
+  color-scheme: light;
+
+  /* Surfaces */
+  --bg: #ffffff;
+  --card: #ffffff;
+  --band: #f4f8fc;          /* tinted sections */
+  --sky: #e3f0fa;           /* hero and header */
+  --raised: #eef2f6;        /* inputs, secondary buttons */
+  --raised-hover: #e3e9f0;
+  --line: rgb(15 34 51 / 0.1);
+  --line-strong: rgb(15 34 51 / 0.16);
+
+  /* Text */
+  --harbour: #0b3954;       /* headlines, hero text, dark bands */
+  --text-1: #0f2233;
+  --text-2: #4a5a69;
+  --text-3: #5b6b7a;
+  --hero-muted: #3e5c73;
+
+  /* Actions */
+  --primary: #ff7a5c;       /* coral buttons */
+  --primary-hover: #ff8d73;
+  --on-primary: #0b2233;
+  --accent: #0e6ba8;        /* ocean: links, icons, progress, focus */
+  --accent-hover: #0b5a8e;
+  --accent-tint: #e1effa;
+
+  /* Category tiles: background and matching ink */
+  --t1: #ddf4ef;  --t1-ink: #0f766e;   /* seafoam */
+  --t2: #ffe6df;  --t2-ink: #b23f25;   /* coral */
+  --t3: #e1effa;  --t3-ink: #0e6ba8;   /* sky */
+  --t4: #fff2cf;  --t4-ink: #8a5a00;   /* butter */
+
+  /* Status chips */
+  --done-bg: #ddf4ef;  --done-fg: #0f6b5c;
+  --prog-bg: #ffe6df;  --prog-fg: #9a3820;
+  --due-bg: #eef2f6;   --due-fg: #4a5a69;
+  --positive: #0f6b5c;
+
+  /* Charts */
+  --chart-neutral: #c9d4df;
+  --chart-grid: rgb(15 34 51 / 0.06);
+
+  /* Dark bands (security, footer) */
+  --dark-bg: #0b3954;
+  --dark-text-1: #ffffff;
+  --dark-text-2: #b9cddd;
+  --dark-text-3: #9fb6c9;
+  --dark-icon: #ff7a5c;
+  --dark-card: rgb(255 255 255 / 0.06);
+  --dark-line: rgb(255 255 255 / 0.14);
+
+  /* Type */
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-jakarta), var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+
+  --fs-meta: 0.8125rem;   /* 13 */
+  --fs-small: 0.875rem;   /* 14 */
+  --fs-ui: 0.9375rem;     /* 15 */
+  --fs-body: 1.0625rem;   /* 17 */
+  --fs-lead: 1.1875rem;   /* 19 */
+  --fs-h3: 1.1875rem;     /* 19 */
+  --fs-h2: clamp(1.75rem, 1.4rem + 1.3vw, 2.5rem);           /* 28 → 40 */
+  --fs-h1-page: clamp(2.25rem, 1.75rem + 1.8vw, 3rem);       /* 36 → 48 */
+  --fs-h1-hero: clamp(2.375rem, 1.5rem + 3.4vw, 3.875rem);   /* 38 → 62 */
+  --fs-figure: clamp(2rem, 1.7rem + 1vw, 2.5rem);            /* 32 → 40 */
+
+  /* Spacing, 4px grid */
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-7: 28px;
+  --s-8: 32px;
+  --s-9: 36px;
+  --s-10: 40px;
+  --s-12: 48px;
+  --s-14: 56px;
+  --s-16: 64px;
+  --s-18: 72px;
+  --s-20: 80px;
+  --s-24: 96px;
+  --s-28: 112px;
+  --s-32: 128px;
+
+  --section-y: var(--s-16);
+  --gutter: var(--s-5);
+  --container: 1200px;
+
+  /* Radius */
+  --r-tag: 8px;
+  --r-control: 12px;
+  --r-card: 18px;
+  --r-panel: 20px;
+  --r-band: 24px;
+
+  /* Depth (neutral shadows only) */
+  --shadow-sm: 0 1px 2px rgb(0 0 0 / 0.05);
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.05), 0 12px 32px rgb(0 0 0 / 0.08);
+  --shadow-float: 0 2px 6px rgb(0 0 0 / 0.04), 0 16px 36px rgb(0 0 0 / 0.08);
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 150ms;
+  --dur-menu: 200ms;
+  --dur-enter: 400ms;
+}
+
+@media (min-width: 960px) {
+  :root {
+    --section-y: var(--s-24);
+    --gutter: var(--s-8);
+  }
+}
