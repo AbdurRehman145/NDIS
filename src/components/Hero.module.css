@@ -1,0 +1,283 @@
+/* Copy on white; a harbour panel on the right that the collage straddles */
+.hero {
+  position: relative;
+  overflow: clip;
+  padding-top: calc(var(--header-h) + var(--s-10));
+  padding-bottom: var(--s-16);
+  background: var(--bg);
+}
+
+/* The panel only shows on wide screens; phones get a harbour block behind the collage */
+.panel {
+  display: none;
+}
+
+.grid {
+  position: relative;
+  display: grid;
+  gap: var(--s-12);
+  align-items: center;
+}
+
+.copy {
+  display: grid;
+  justify-items: start;
+  gap: var(--s-6);
+  /* Headline size follows the column width, so each line stays on one line */
+  container-type: inline-size;
+}
+
+/* Two-tone headline: a soft first line, a strong second line */
+.title {
+  display: grid;
+  gap: 0.06em;
+  width: 100%;
+  font-size: clamp(2rem, 9.6cqi, 4rem);
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+
+.titleSoft {
+  color: var(--text-3);
+  font-family: var(--font-sans);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+}
+
+.titleStrong {
+  color: var(--harbour);
+}
+
+.lede {
+  max-width: 31rem;
+  padding-left: var(--s-4);
+  border-left: 3px solid var(--primary);
+  color: var(--text-2);
+  font-size: var(--fs-lead);
+  line-height: 1.8rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-3) var(--s-6);
+}
+
+.textCta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  min-height: 44px;
+  color: var(--harbour);
+  font-size: var(--fs-ui);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 4px;
+  transition: text-decoration-color var(--dur-fast) var(--ease);
+}
+
+.textCta:hover {
+  text-decoration-color: currentColor;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-5) var(--s-10);
+  margin-top: var(--s-2);
+}
+
+.stats li {
+  display: grid;
+  gap: var(--s-1);
+}
+
+.statFigure {
+  color: var(--harbour);
+  font-family: var(--font-display);
+  font-size: 2.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+}
+
+.statLabel {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  line-height: 1.25rem;
+}
+
+.statLabel svg {
+  flex: none;
+  color: var(--accent);
+}
+
+/* Collage: two staggered columns of photos, a coral tile and a caption */
+.collage {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--s-3);
+  min-width: 0;
+  padding: var(--s-3);
+  border-radius: var(--r-band);
+  background: var(--dark-bg);
+}
+
+.colA,
+.colB {
+  display: grid;
+  align-content: start;
+  gap: var(--s-3);
+  min-width: 0;
+}
+
+.colB {
+  padding-top: var(--s-10);
+}
+
+.tile {
+  display: grid;
+  align-content: space-between;
+  gap: var(--s-6);
+  min-height: 168px;
+  padding: var(--s-5);
+  border-radius: var(--r-card);
+  background: var(--primary);
+  color: var(--on-primary);
+  transition: background-color var(--dur-fast) var(--ease);
+}
+
+.tile:hover {
+  background: var(--primary-hover);
+}
+
+.tile:focus-visible {
+  outline-color: var(--harbour);
+}
+
+.tileTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.tileIcon {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-control);
+  background: rgb(255 255 255 / 0.35);
+}
+
+.tileText {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.6rem;
+  text-wrap: balance;
+}
+
+.captioned {
+  position: relative;
+}
+
+.caption {
+  position: absolute;
+  right: var(--s-3);
+  bottom: var(--s-3);
+  z-index: 2;
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--r-control);
+  background: #fff;
+  color: var(--harbour);
+  font-family: var(--font-display);
+  font-size: var(--fs-small);
+  font-weight: 700;
+  line-height: 1.25rem;
+  box-shadow: var(--shadow-sm);
+}
+
+@media (max-width: 479px) {
+  /* Three stats in one row on phones */
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: space-between;
+    gap: var(--s-4);
+    width: 100%;
+  }
+
+  .statFigure {
+    font-size: 1.625rem;
+  }
+
+  .statLabel {
+    align-items: flex-start;
+  }
+
+  .statLabel svg {
+    margin-top: 3px;
+  }
+
+  .tile {
+    min-height: 140px;
+    padding: var(--s-4);
+  }
+
+  .tileText {
+    font-size: 1.0625rem;
+    line-height: 1.375rem;
+  }
+
+  .caption {
+    right: var(--s-2);
+    bottom: var(--s-2);
+    font-size: var(--fs-meta);
+    line-height: 1.125rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .hero {
+    padding-top: calc(var(--header-h) + var(--s-16));
+    padding-bottom: var(--s-20);
+  }
+
+  /* Starts two thirds of the way across the photo column, so the first photos straddle it */
+  .panel {
+    display: block;
+    position: absolute;
+    top: var(--s-3);
+    right: 0;
+    bottom: 0;
+    left: calc(
+      (100% - min(100% - 2 * var(--gutter), var(--container))) / 2 +
+        min(100% - 2 * var(--gutter), var(--container)) * 0.66 + 20px
+    );
+    border-radius: var(--r-band) 0 0 var(--r-band);
+    background: var(--dark-bg);
+  }
+
+  .grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--s-14);
+  }
+
+  .collage {
+    padding: 0;
+    border-radius: 0;
+    background: none;
+  }
+
+  /* The tile reaches out past the photo above it, into the white */
+  .tile {
+    margin-left: calc(-1 * var(--s-12));
+  }
+}

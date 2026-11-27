@@ -13,6 +13,12 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+/* Sections land below the floating navigation when linked to */
+section[id] {
+  scroll-margin-top: calc(var(--header-h) - var(--s-3));
 }
 
 body {
@@ -150,9 +156,74 @@ ol[role="list"] {
 
 .section-head {
   display: grid;
+  justify-items: start;
   gap: var(--s-4);
   margin-bottom: var(--s-12);
   max-width: 44rem;
+}
+
+.section-head[data-align="center"] {
+  justify-items: center;
+  max-width: 48rem;
+  margin-inline: auto;
+  text-align: center;
+}
+
+.section-head[data-align="center"] .lead {
+  margin-inline: auto;
+}
+
+/* Small pill label above section headings */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-1) var(--s-3);
+  border: 1px solid rgb(11 57 84 / 0.12);
+  border-radius: var(--r-pill);
+  background: var(--sky);
+  color: var(--harbour);
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  line-height: 1.25rem;
+}
+
+.eyebrow::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+/* Section surfaces: plain tinted and dark bands */
+.surface-light {
+  background-color: var(--band);
+}
+
+.surface-dark {
+  background-color: var(--dark-bg);
+  color: var(--dark-text-1);
+}
+
+.surface-dark .h2,
+.surface-dark h2,
+.surface-dark h3 {
+  color: var(--dark-text-1);
+}
+
+.surface-dark .lead {
+  color: var(--dark-text-2);
+}
+
+.surface-dark .eyebrow {
+  border-color: rgb(255 255 255 / 0.18);
+  background: rgb(255 255 255 / 0.06);
+  color: var(--dark-text-1);
+}
+
+.surface-dark .text-link {
+  color: var(--dark-link);
 }
 
 /* The one entrance on load: hero content fades and rises */
@@ -173,6 +244,10 @@ ol[role="list"] {
 }
 
 @media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
   *,
   *::before,
   *::after {

@@ -6,6 +6,36 @@ type Props = {
   lead?: string;
 };
 
+/** The two lists on their own: what assistants handle, and what stays with the team. */
+export function ScopeColumns() {
+  return (
+    <div className={styles.cols}>
+      <div className={styles.col}>
+        <h3 className={styles.colTitle}>Your assistant handles</h3>
+        <ul role="list" className={styles.list}>
+          {assistantHandles.map((item) => (
+            <li key={item}>
+              <span className={`${styles.marker} ${styles.markerDo}`} aria-hidden="true" />
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div className={styles.col}>
+        <h3 className={styles.colTitle}>Stays with your team</h3>
+        <ul role="list" className={styles.list}>
+          {staysWithTeam.map((item) => (
+            <li key={item}>
+              <span className={`${styles.marker} ${styles.markerStay}`} aria-hidden="true" />
+              {item}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}
+
 /** Dark harbour band: what assistants handle, and what stays with the provider's team. */
 export function ScopeBand({
   title = "Clear about who does what",

@@ -7,6 +7,8 @@ import { loadCalendly } from "./calendly";
 
 type Props = {
   label?: string;
+  /** Optional icon shown before the label. */
+  icon?: React.ReactNode;
   variant?: ButtonVariant;
   size?: ButtonSize;
   className?: string;
@@ -16,13 +18,14 @@ type Props = {
  * Every "Book a free call" button. Reads site.bookingUrl: a link to the
  * contact page for now, Calendly's popup once a Calendly URL is set.
  */
-export function BookingButton({ label = "Book a free call", variant = "primary", size = "lg", className }: Props) {
+export function BookingButton({ label = "Book a free call", icon, variant = "primary", size = "lg", className }: Props) {
   const url = site.bookingUrl;
   const cls = buttonClass(variant, size, className);
 
   if (!isCalendly(url)) {
     return (
       <Link href={url} className={cls}>
+        {icon}
         {label}
       </Link>
     );
@@ -42,6 +45,7 @@ export function BookingButton({ label = "Book a free call", variant = "primary",
         }
       }}
     >
+      {icon}
       {label}
     </a>
   );

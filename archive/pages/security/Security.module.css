@@ -1,0 +1,73 @@
+/* Detail sections as white cards: icon and heading on the left, points on the right */
+.blocks {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.block {
+  display: grid;
+  gap: var(--s-4);
+  padding: var(--s-7);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--card);
+  scroll-margin-top: calc(var(--header-h) + var(--s-4));
+}
+
+.blockHead {
+  display: flex;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.badge {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-control);
+}
+
+.badge[data-tone="1"] { background: var(--t1); color: var(--t1-ink); }
+.badge[data-tone="2"] { background: var(--t2); color: var(--t2-ink); }
+.badge[data-tone="3"] { background: var(--t3); color: var(--t3-ink); }
+.badge[data-tone="4"] { background: var(--t4); color: var(--t4-ink); }
+
+.blockTitle {
+  color: var(--harbour);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.points {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.points li {
+  position: relative;
+  padding-left: var(--s-5);
+  color: var(--text-2);
+  line-height: 1.625rem;
+}
+
+.points li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  /* centred on the first line: (26px line height - 8px) / 2 */
+  top: 9px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+@media (min-width: 960px) {
+  .block {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    gap: var(--s-10);
+    align-items: start;
+  }
+}

@@ -1,0 +1,30 @@
+.wrap {
+  display: grid;
+  gap: var(--s-6);
+  margin-top: var(--s-16);
+  padding-top: var(--s-10);
+  border-top: 1px solid var(--line-strong);
+}
+
+.title {
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.25rem;
+  text-align: center;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--s-8) var(--s-12);
+}
+
+.logo {
+  width: auto;
+  height: 36px;
+  max-width: 160px;
+  object-fit: contain;
+}

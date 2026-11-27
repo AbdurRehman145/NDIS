@@ -1,112 +1,191 @@
-/* Hero: sky band, text left, the week board right */
-.hero {
-  padding-top: var(--s-10);
-  padding-bottom: var(--s-16);
-  background: var(--sky);
-  color: var(--harbour);
+/* About: heading and intro side by side above the open points */
+.aboutHead {
+  display: grid;
+  gap: var(--s-5);
+  margin-bottom: var(--s-12);
 }
 
-.heroGrid {
+.aboutTitle {
+  max-width: 16ch;
+}
+
+.aboutIntro {
   display: grid;
-  gap: var(--s-12);
+  justify-items: start;
+  gap: var(--s-4);
+}
+
+/* How it works */
+.howGrid {
+  display: grid;
+  gap: var(--s-10);
   align-items: center;
 }
 
-.heroCopy {
+/* Security: heading left, cards right */
+.securityGrid {
   display: grid;
-  justify-items: start;
-  gap: var(--s-5);
+  gap: var(--s-10);
+  align-items: start;
 }
 
-.heroTitle {
-  max-width: 14ch;
-  color: var(--harbour);
-  font-size: var(--fs-h1-hero);
-  line-height: 1.05;
-  letter-spacing: -0.03em;
+.securityCopy {
+  display: grid;
+  gap: var(--s-4);
 }
 
-.heroTitle em {
-  font-style: normal;
-  color: var(--accent);
+/* Small label above a list (contact section) */
+.listTitle {
+  margin-bottom: var(--s-3);
+  color: var(--text-1);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.25rem;
 }
 
-.lede {
-  max-width: 34rem;
-  color: var(--hero-muted);
-  font-size: var(--fs-lead);
-  line-height: 1.8rem;
+/* Contact: copy and next steps left, the form right */
+.contactGrid {
+  display: grid;
+  gap: var(--s-10);
+  align-items: start;
 }
 
-.actions {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-3);
-  margin-top: var(--s-2);
-}
-
-.heroVisual {
+.contactCopy {
   min-width: 0;
 }
 
-/* The dark harbour band */
-.dark {
-  background: var(--dark-bg);
-  color: var(--dark-text-1);
+.callSteps {
+  padding: var(--s-7);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--card);
 }
 
-.dark :global(.h2) {
-  color: var(--dark-text-1);
+.stepList {
+  display: grid;
+  gap: var(--s-5);
+  margin-top: var(--s-2);
 }
 
-.dark :global(.lead) {
-  color: var(--dark-text-2);
+.stepList li {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: var(--s-4);
+  align-items: start;
 }
 
-.darkMore {
-  margin-top: var(--s-8);
-}
-
-.darkLink {
-  display: inline-flex;
-  align-items: center;
-  gap: var(--s-2);
-  color: var(--dark-text-1);
-  font-size: var(--fs-ui);
-  font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: rgb(255 255 255 / 0.35);
-  text-underline-offset: 4px;
-  transition: text-decoration-color var(--dur-fast) var(--ease);
-}
-
-.darkLink:hover {
-  text-decoration-color: currentColor;
-}
-
-.darkLink:focus-visible {
-  outline-color: #fff;
-}
-
-.pricingNote {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--s-3) var(--s-6);
-  margin-top: var(--s-6);
-  color: var(--text-3);
+.stepNumber {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--on-primary);
   font-size: var(--fs-small);
+  font-weight: 700;
+}
+
+.stepTitle {
+  color: var(--harbour);
+  font-weight: 600;
+  line-height: 1.5rem;
+}
+
+.stepText {
+  margin-top: 2px;
+  color: var(--text-2);
+  font-size: var(--fs-ui);
+  line-height: 1.5rem;
+}
+
+.details {
+  display: grid;
+  gap: var(--s-3);
+  margin-top: var(--s-6);
+  padding-top: var(--s-5);
+  border-top: 1px solid var(--line);
+  font-size: var(--fs-small);
+  line-height: 1.25rem;
+}
+
+.details dt {
+  color: var(--text-3);
+  font-size: var(--fs-meta);
+}
+
+.details a {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.formCol {
+  min-width: 0;
+}
+
+.formCard {
+  padding: var(--s-7);
+  border: 1px solid var(--line);
+  border-radius: var(--r-card);
+  background: var(--card);
+  box-shadow: var(--shadow-card);
+}
+
+.formTitle {
+  margin-bottom: var(--s-5);
+  color: var(--harbour);
+  font-size: 1.375rem;
+  line-height: 1.75rem;
+}
+
+/* FAQ beside a photo */
+.faqGrid {
+  display: grid;
+  gap: var(--s-10);
+  align-items: start;
+}
+
+.faqCopy {
+  min-width: 0;
 }
 
 @media (min-width: 1024px) {
-  .hero {
-    padding-top: var(--s-14);
-    padding-bottom: var(--s-18);
+  .aboutHead {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--s-16);
+    align-items: end;
   }
 
-  .heroGrid {
+
+  .howGrid {
     grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    gap: var(--s-14);
+    gap: var(--s-16);
   }
+
+  .faqGrid {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: var(--s-16);
+  }
+
+  /* The photo stays beside the longer question list */
+  .faqPhoto {
+    position: sticky;
+    top: calc(var(--header-h) + var(--s-6));
+  }
+
+  .securityGrid {
+    grid-template-columns: minmax(0, 4fr) minmax(0, 7fr);
+    gap: var(--s-16);
+  }
+
+  .securityCopy {
+    position: sticky;
+    top: calc(var(--header-h) + var(--s-6));
+  }
+
+  .contactGrid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+    gap: var(--s-16);
+  }
+
 }

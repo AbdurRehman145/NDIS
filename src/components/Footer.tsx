@@ -3,14 +3,6 @@ import { nav, site } from "@/config";
 import { Logo } from "./Logo";
 import styles from "./Footer.module.css";
 
-const company = [
-  { href: "/about/", label: "About" },
-  { href: "/pricing/", label: "Pricing" },
-  { href: "/security/", label: "Security and privacy" },
-  { href: "/faq/", label: "FAQ" },
-  { href: "/contact/", label: "Contact" },
-];
-
 const legal = [
   { href: "/privacy/", label: "Privacy policy" },
   { href: "/terms/", label: "Terms of service" },
@@ -24,7 +16,9 @@ export function Footer() {
       <div className={`container ${styles.grid}`}>
         <div className={styles.brand}>
           <Logo tone="light" />
-          <p className={styles.blurb}>Trained virtual assistants for Australian NDIS providers</p>
+          <p className={styles.blurb}>
+            Trained virtual assistants for NDIS providers, and for disability providers in the US and Canada
+          </p>
           {(site.email || site.phone) && (
             <ul role="list" className={styles.contact}>
               {site.email && (
@@ -40,8 +34,7 @@ export function Footer() {
             </ul>
           )}
         </div>
-        <FooterColumn title="Services" links={nav.services} />
-        <FooterColumn title="Company" links={company} />
+        <FooterColumn title="Explore" links={nav.footer} wide />
         <FooterColumn title="Legal" links={legal} />
       </div>
       <div className={`container ${styles.bottom}`}>
@@ -54,11 +47,19 @@ export function Footer() {
   );
 }
 
-function FooterColumn({ title, links }: { title: string; links: { href: string; label: string }[] }) {
+function FooterColumn({
+  title,
+  links,
+  wide = false,
+}: {
+  title: string;
+  links: { href: string; label: string }[];
+  wide?: boolean;
+}) {
   return (
-    <div>
+    <div className={wide ? styles.wide : undefined}>
       <h2 className={styles.colTitle}>{title}</h2>
-      <ul role="list" className={styles.list}>
+      <ul role="list" className={styles.list} data-wide={wide || undefined}>
         {links.map((l) => (
           <li key={l.href}>
             <Link href={l.href}>{l.label}</Link>

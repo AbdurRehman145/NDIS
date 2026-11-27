@@ -8,7 +8,7 @@ export function Safeguards({ tone = "light" }: { tone?: "light" | "dark" }) {
       {safeguards.map((s) => (
         <li key={s.title} className={styles.item}>
           <span className={styles.icon}>
-            <Icon name={s.icon} size={20} strokeWidth={1.75} />
+            <Icon name={s.icon} size={22} strokeWidth={1.75} />
           </span>
           <div>
             <h3 className={styles.title}>{s.title}</h3>

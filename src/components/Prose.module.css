@@ -12,7 +12,7 @@
   color: var(--harbour);
   font-size: 1.5rem;
   line-height: 2rem;
-  scroll-margin-top: calc(72px + var(--s-6));
+  scroll-margin-top: calc(var(--header-h) + var(--s-4));
 }
 
 .prose > h2:first-child {

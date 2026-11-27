@@ -1,69 +1,101 @@
 .section {
-  margin-bottom: var(--section-y);
+  margin-block: var(--section-y);
 }
 
 .spaced {
   margin-top: var(--section-y);
 }
 
-/* The coral closing band */
-.band {
+.panel {
   display: grid;
-  gap: var(--s-6);
+  gap: var(--s-10);
+  align-items: center;
   padding: var(--s-10) var(--s-6);
   border-radius: var(--r-band);
-  background: var(--primary);
-  color: var(--on-primary);
 }
 
-.band .title {
-  max-width: 32rem;
-  color: var(--on-primary);
+.copy {
+  display: grid;
+  justify-items: start;
+  gap: var(--s-5);
+}
+
+.panel .title {
+  max-width: 18ch;
+  color: var(--dark-text-1);
 }
 
 .text {
-  margin-top: var(--s-3);
-  max-width: 34rem;
+  max-width: 32rem;
+  color: var(--dark-text-2);
   font-size: var(--fs-lead);
-  line-height: 1.75rem;
+  line-height: 1.8rem;
 }
 
-.action {
-  display: grid;
-  align-content: center;
-  justify-items: start;
-  gap: var(--s-4);
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+  margin-top: var(--s-2);
 }
 
-.next {
-  display: grid;
-  gap: var(--s-2);
+/* "What happens on the call" box: 24px panel corner, 20px box corner */
+.steps {
+  padding: var(--s-6);
+  border: 1px solid var(--dark-card-line);
+  border-radius: var(--r-panel);
+  background: var(--dark-card);
+}
+
+.stepsTitle {
+  margin-bottom: var(--s-5);
+  color: var(--dark-text-2);
   font-size: var(--fs-small);
-  font-weight: 500;
+  font-weight: 600;
   line-height: 1.25rem;
 }
 
-.next li {
-  display: flex;
-  align-items: center;
-  gap: var(--s-3);
+.list {
+  display: grid;
+  gap: var(--s-5);
 }
 
-.next span {
-  display: inline-grid;
+.list li {
+  display: grid;
+  grid-template-columns: 32px 1fr;
+  gap: var(--s-4);
+  align-items: start;
+}
+
+.number {
+  display: grid;
   place-items: center;
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
   border-radius: 50%;
-  background: rgb(11 34 51 / 0.12);
-  font-size: 0.75rem;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: var(--fs-small);
+  font-weight: 700;
+}
+
+.stepTitle {
+  color: var(--dark-text-1);
   font-weight: 600;
+  line-height: 1.5rem;
+}
+
+.stepText {
+  margin-top: 2px;
+  color: var(--dark-text-2);
+  font-size: var(--fs-ui);
+  line-height: 1.5rem;
 }
 
 @media (min-width: 960px) {
-  .band {
-    grid-template-columns: 1.4fr 1fr;
-    gap: var(--s-12);
-    padding: var(--s-14) var(--s-16);
+  .panel {
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: var(--s-16);
+    padding: var(--s-16);
   }
 }

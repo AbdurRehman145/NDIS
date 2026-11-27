@@ -1,0 +1,210 @@
+/* One white panel, one ruled row per country */
+.panel {
+  padding-inline: var(--s-6);
+  border: 1px solid var(--line);
+  border-radius: var(--r-band);
+  background: var(--card);
+}
+
+.row {
+  display: grid;
+  gap: var(--s-6);
+  padding-block: var(--s-8);
+}
+
+.row + .row {
+  border-top: 1px solid var(--line);
+}
+
+/* Country tile, name and badge: a line on phones, a column on desktop */
+.head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-3);
+}
+
+.code {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 52px;
+  height: 52px;
+  border-radius: var(--r-control);
+  background: var(--tile);
+  color: var(--tile-ink);
+  font-family: var(--font-display);
+  font-size: 1.125rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+/* Each country keeps its own tile colour */
+.row[data-region="au"] {
+  --tile: var(--t2);
+  --tile-ink: var(--t2-ink);
+}
+
+.row[data-region="us"] {
+  --tile: var(--t3);
+  --tile-ink: var(--t3-ink);
+}
+
+.row[data-region="ca"] {
+  --tile: var(--t1);
+  --tile-ink: var(--t1-ink);
+}
+
+.country {
+  color: var(--text-1);
+  font-size: var(--fs-ui);
+  font-weight: 600;
+  line-height: 1.5rem;
+}
+
+.badge {
+  margin-left: auto;
+  padding: 2px var(--s-3);
+  border-radius: var(--r-pill);
+  background: var(--primary);
+  color: var(--on-primary);
+  font-size: var(--fs-meta);
+  font-weight: 600;
+  line-height: 1.25rem;
+  white-space: nowrap;
+}
+
+/* The program */
+.copy {
+  display: grid;
+  align-content: start;
+  justify-items: start;
+  gap: var(--s-3);
+}
+
+.title {
+  color: var(--harbour);
+  font-size: 1.625rem;
+  line-height: 2.125rem;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.lead {
+  max-width: 30rem;
+  color: var(--text-2);
+  font-size: var(--fs-body);
+  line-height: 1.625rem;
+}
+
+.privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+  color: var(--text-3);
+  font-size: var(--fs-small);
+  line-height: 1.375rem;
+}
+
+.privacy svg {
+  flex: none;
+  margin-top: 3px;
+  color: var(--accent);
+}
+
+.link {
+  justify-self: start;
+  margin-top: var(--s-3);
+}
+
+/* What we handle */
+.detail {
+  display: grid;
+  align-content: start;
+  gap: var(--s-3);
+}
+
+.listTitle {
+  color: var(--text-3);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.25rem;
+}
+
+.items {
+  display: grid;
+  gap: var(--s-3);
+}
+
+.items li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--s-3);
+  color: var(--text-1);
+  font-size: var(--fs-ui);
+  line-height: 1.5rem;
+}
+
+/* Tick in the row's tile colours, centred on the first line */
+.items svg {
+  flex: none;
+  box-sizing: content-box;
+  margin-top: 1px;
+  padding: 3px;
+  border-radius: 50%;
+  background: var(--tile);
+  color: var(--tile-ink);
+  width: 16px;
+  height: 16px;
+}
+
+@media (min-width: 768px) {
+  .panel {
+    padding-inline: var(--s-10);
+  }
+
+  .row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    column-gap: var(--s-10);
+    padding-block: var(--s-10);
+  }
+
+  .head {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .row {
+    grid-template-columns: 8.5rem minmax(0, 1.1fr) minmax(0, 1fr);
+    column-gap: var(--s-10);
+  }
+
+  /* Tile above the name, badge below */
+  .head {
+    grid-column: auto;
+    flex-direction: column;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: var(--s-3);
+  }
+
+  .code {
+    width: 72px;
+    height: 72px;
+    border-radius: var(--r-card);
+    font-size: 1.5rem;
+  }
+
+  .badge {
+    margin-left: 0;
+  }
+}
+
+@media (min-width: 1280px) {
+  .row {
+    grid-template-columns: 11rem minmax(0, 1.1fr) minmax(0, 1fr);
+    column-gap: var(--s-12);
+  }
+}

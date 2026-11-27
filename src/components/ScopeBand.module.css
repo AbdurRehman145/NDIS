@@ -1,5 +1,5 @@
 .band {
-  background: var(--dark-bg);
+  background-color: var(--dark-bg);
   color: var(--dark-text-1);
 }
 

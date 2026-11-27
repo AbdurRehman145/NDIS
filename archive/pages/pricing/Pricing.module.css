@@ -1,0 +1,27 @@
+.plansSection {
+  padding-top: var(--s-6);
+}
+
+.note {
+  margin-top: var(--s-6);
+  color: var(--dark-text-2);
+  font-size: var(--fs-small);
+}
+
+.calcSection {
+  scroll-margin-top: var(--header-h);
+}
+
+.avoided {
+  display: grid;
+  gap: var(--s-3);
+  width: 100%;
+  margin-top: var(--s-2);
+}
+
+.avoidedTitle {
+  color: var(--text-1);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.25rem;
+}

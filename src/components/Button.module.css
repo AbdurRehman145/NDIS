@@ -4,7 +4,7 @@
   justify-content: center;
   gap: var(--s-2);
   border: 1.5px solid transparent;
-  border-radius: var(--r-control);
+  border-radius: var(--r-pill);
   font-weight: 600;
   white-space: nowrap;
   transition:
@@ -20,7 +20,7 @@
 
 .lg {
   height: 48px;
-  padding-inline: var(--s-5);
+  padding-inline: var(--s-6);
   font-size: 1rem;
 }
 
@@ -57,14 +57,19 @@
   background: var(--raised);
 }
 
-/* Outline on the sky hero */
+/* White outline, used on dark harbour heroes and bands */
 .ghost {
-  border-color: rgb(11 57 84 / 0.3);
-  color: var(--harbour);
+  border-color: rgb(255 255 255 / 0.5);
+  color: #fff;
 }
 
 .ghost:hover {
-  background: rgb(11 57 84 / 0.06);
+  border-color: #fff;
+  background: rgb(255 255 255 / 0.08);
+}
+
+.ghost:focus-visible {
+  outline-color: #fff;
 }
 
 /* Harbour fill, used on the coral band */

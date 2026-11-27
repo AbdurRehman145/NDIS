@@ -26,6 +26,8 @@
   color: var(--harbour);
 }
 
+/* The header can switch the light logo to dark over a white hero */
 .logo[data-tone="light"] .word {
-  color: #fff;
+  color: var(--logo-light-word, #fff);
+  transition: color var(--dur-menu) var(--ease);
 }

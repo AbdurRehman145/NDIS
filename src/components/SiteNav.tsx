@@ -2,40 +2,37 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { useEffect, useRef, useState } from "react";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Menu, X } from "lucide-react";
 import { nav } from "@/config";
 import { BookingButton } from "./BookingButton";
 import styles from "./SiteNav.module.css";
 
+const ids = nav.main.map((l) => l.href.split("#")[1]);
+
+/** Links that scroll to homepage sections. The one in view is highlighted. */
 export function SiteNav() {
   const pathname = usePathname();
-  const [servicesOpen, setServicesOpen] = useState(false);
   const [mobileOpen, setMobileOpen] = useState(false);
-  const servicesRef = useRef<HTMLLIElement>(null);
+  const [active, setActive] = useState<string | null>(null);
 
-  // Close menus after navigating
+  // Highlight the section currently in view (homepage only). Every section is
+  // watched, so the highlight clears over the hero and sections not in the menu.
   useEffect(() => {
-    setServicesOpen(false);
-    setMobileOpen(false);
+    if (pathname !== "/") {
+      setActive(null);
+      return;
+    }
+    const sections = Array.from(document.querySelectorAll<HTMLElement>("main section"));
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const e of entries) if (e.isIntersecting) setActive(ids.includes(e.target.id) ? e.target.id : null);
+      },
+      { rootMargin: "-45% 0px -50% 0px" },
+    );
+    sections.forEach((s) => observer.observe(s));
+    return () => observer.disconnect();
   }, [pathname]);
-
-  // Close the services menu on outside click or Escape
-  useEffect(() => {
-    if (!servicesOpen) return;
-    const onDown = (e: PointerEvent) => {
-      if (!servicesRef.current?.contains(e.target as Node)) setServicesOpen(false);
-    };
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setServicesOpen(false);
-    };
-    document.addEventListener("pointerdown", onDown);
-    document.addEventListener("keydown", onKey);
-    return () => {
-      document.removeEventListener("pointerdown", onDown);
-      document.removeEventListener("keydown", onKey);
-    };
-  }, [servicesOpen]);
 
   useEffect(() => {
     if (!mobileOpen) return;
@@ -46,45 +43,15 @@ export function SiteNav() {
     return () => document.removeEventListener("keydown", onKey);
   }, [mobileOpen]);
 
-  const current = (href: string) => (pathname === href ? "page" : undefined);
-  const inServices = pathname.startsWith("/services");
+  const isActive = (href: string) => (active && href.endsWith(`#${active}`) ? "true" : undefined);
 
   return (
     <>
       <nav aria-label="Main" className={styles.desktop}>
         <ul role="list" className={styles.links}>
-          <li ref={servicesRef} className={styles.dropdown}>
-            <button
-              type="button"
-              className={styles.link}
-              data-active={inServices || undefined}
-              aria-expanded={servicesOpen}
-              aria-controls="services-menu"
-              onClick={() => setServicesOpen((o) => !o)}
-            >
-              Services
-              <ChevronDown size={16} strokeWidth={1.75} aria-hidden="true" className={styles.chevron} />
-            </button>
-            <div id="services-menu" className={styles.menu} data-open={servicesOpen || undefined}>
-              <ul role="list">
-                {nav.services.map((item) => (
-                  <li key={item.href}>
-                    <Link
-                      href={item.href}
-                      className={styles.menuItem}
-                      aria-current={current(item.href)}
-                      onClick={() => setServicesOpen(false)}
-                    >
-                      {item.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </li>
           {nav.main.map((item) => (
             <li key={item.href}>
-              <Link href={item.href} className={styles.link} aria-current={current(item.href)}>
+              <Link href={item.href} className={styles.link} aria-current={isActive(item.href)}>
                 {item.label}
               </Link>
             </li>
@@ -101,33 +68,22 @@ export function SiteNav() {
         aria-label={mobileOpen ? "Close menu" : "Open menu"}
         onClick={() => setMobileOpen((o) => !o)}
       >
-        {mobileOpen ? <X size={20} strokeWidth={1.75} aria-hidden="true" /> : <Menu size={20} strokeWidth={1.75} aria-hidden="true" />}
+        {mobileOpen ? (
+          <X size={20} strokeWidth={1.75} aria-hidden="true" />
+        ) : (
+          <Menu size={20} strokeWidth={1.75} aria-hidden="true" />
+        )}
       </button>
 
       <div id="mobile-menu" className={styles.mobilePanel} hidden={!mobileOpen}>
-        <nav aria-label="Main" className="container">
-          <p className={styles.mobileLabel}>Services</p>
+        <nav aria-label="Main">
           <ul role="list" className={styles.mobileList}>
-            {nav.services.map((item) => (
-              <li key={item.href}>
-                <Link
-                  href={item.href}
-                  className={styles.mobileItem}
-                  aria-current={current(item.href)}
-                  onClick={() => setMobileOpen(false)}
-                >
-                  {item.label}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <ul role="list" className={`${styles.mobileList} ${styles.mobileMain}`}>
             {nav.main.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   className={styles.mobileItem}
-                  aria-current={current(item.href)}
+                  aria-current={isActive(item.href)}
                   onClick={() => setMobileOpen(false)}
                 >
                   {item.label}
@@ -135,7 +91,9 @@ export function SiteNav() {
               </li>
             ))}
           </ul>
-          <BookingButton className={styles.mobileCta} />
+          <div onClick={() => setMobileOpen(false)}>
+            <BookingButton className={styles.mobileCta} />
+          </div>
         </nav>
       </div>
     </>

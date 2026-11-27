@@ -1,0 +1,116 @@
+/* Country switcher above the plans */
+.picker {
+  margin: 0 0 var(--s-10);
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+
+.legend {
+  margin: 0 auto var(--s-3);
+  padding: 0;
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.25rem;
+  text-align: center;
+}
+
+.segments {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--s-1);
+  width: min(100%, 480px);
+  margin-inline: auto;
+  padding: var(--s-1);
+  border-radius: var(--r-pill);
+  background: var(--raised);
+}
+
+.segment {
+  position: relative;
+}
+
+.segment input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.segment span {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding-inline: var(--s-2);
+  border-radius: var(--r-pill);
+  color: var(--text-2);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.125rem;
+  text-align: center;
+  transition:
+    background-color var(--dur-fast) var(--ease),
+    color var(--dur-fast) var(--ease);
+}
+
+.segment input:checked + span {
+  background: var(--harbour);
+  color: #fff;
+}
+
+.segment input:not(:checked):hover + span {
+  color: var(--harbour);
+}
+
+.segment input:focus-visible + span {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.note {
+  margin-top: var(--s-6);
+  color: var(--text-3);
+  font-size: var(--fs-small);
+  text-align: center;
+}
+
+/* The calculator beside what a local hire costs on top */
+.calcGrid {
+  display: grid;
+  gap: var(--s-10);
+  align-items: center;
+  margin-top: var(--s-16);
+}
+
+.calcCopy {
+  min-width: 0;
+}
+
+.subTitle {
+  margin-bottom: var(--s-5);
+  color: var(--harbour);
+  font-size: 1.5rem;
+  line-height: 2rem;
+}
+
+.body {
+  margin-bottom: var(--s-6);
+  color: var(--text-2);
+}
+
+.listTitle {
+  margin-bottom: var(--s-3);
+  color: var(--text-1);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .calcGrid {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: var(--s-16);
+  }
+}

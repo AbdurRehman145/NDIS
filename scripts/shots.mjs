@@ -17,21 +17,10 @@ const value = (name, fallback) => {
 
 const allPages = [
   "/",
-  "/services/",
-  "/services/support-coordinators/",
-  "/services/plan-managers/",
-  "/services/allied-health/",
-  "/services/sil-providers/",
-  "/pricing/",
-  "/security/",
-  "/about/",
-  "/faq/",
-  "/contact/",
   "/thank-you/",
   "/privacy/",
   "/terms/",
   "/accessibility/",
-  "/styleguide/",
   "/missing-page/",
 ];
 
@@ -51,6 +40,22 @@ try {
     for (const path of pages.length ? pages : allPages) {
       await page.goto(base + path, { waitUntil: "networkidle" });
       await page.evaluate(() => document.fonts.ready);
+      // Scroll through once so lazy-loaded photos load before the capture
+      await page.evaluate(async () => {
+        for (let y = 0; y < document.body.scrollHeight; y += 600) {
+          window.scrollTo(0, y);
+          await new Promise((r) => setTimeout(r, 80));
+        }
+        window.scrollTo(0, 0);
+      });
+      // Then make sure every photo has finished loading
+      await page.evaluate(async () => {
+        document.querySelectorAll("img[loading=lazy]").forEach((img) => (img.loading = "eager"));
+        await Promise.all(
+          [...document.images].filter((img) => !img.complete).map((img) => new Promise((r) => { img.onload = img.onerror = r; })),
+        );
+      });
+      await page.waitForLoadState("networkidle");
       await page.waitForTimeout(600); // let the one hero entrance finish
       const name = path === "/" ? "home" : path.replace(/^\/|\/$/g, "").replace(/\//g, "_");
       const file = `shots/${name}${el ? "-el" : ""}-${width}.png`;

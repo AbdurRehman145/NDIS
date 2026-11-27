@@ -13,7 +13,7 @@ export default function PrivacyPage() {
   const contact = site.email ? (
     <a href={`mailto:${site.email}`}>{site.email}</a>
   ) : (
-    <a href="/contact/">our contact page</a>
+    <a href="/#contact">our contact form</a>
   );
 
   return (
@@ -57,7 +57,7 @@ export default function PrivacyPage() {
           <h2 id="clients">Information we handle for clients</h2>
           <p>
             When our assistants work in a client&apos;s systems, any participant information is handled under our
-            service agreement with that client and the safeguards on our <a href="/security/">Security page</a>.
+            service agreement with that client and the safeguards described in our <a href="/#security">security section</a>.
           </p>
 
           <h2 id="secure">Keeping information secure</h2>

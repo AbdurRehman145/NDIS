@@ -2,7 +2,7 @@
 
 /* A white band to separate sections that hold no cards */
 .band {
-  background: var(--band);
+  background-color: var(--band);
 }
 
 /* Copy beside a visual */

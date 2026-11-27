@@ -1,28 +1,60 @@
 .header {
-  position: sticky;
+  position: fixed;
   top: 0;
-  z-index: 20;
-  background: var(--sky);
-  border-bottom: 1px solid rgb(11 57 84 / 0.08);
+  left: 0;
+  right: 0;
+  z-index: 40;
+  padding-top: var(--s-3);
+  pointer-events: none;
 }
 
-.inner {
+.capsule {
+  position: relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  height: 72px;
+  height: 64px;
+  padding-inline: var(--s-5) var(--s-2);
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: var(--r-pill);
+  background: rgb(8 45 66 / 0.94);
+  box-shadow: 0 8px 24px rgb(0 0 0 / 0.14);
+  pointer-events: auto;
+  transition:
+    background-color var(--dur-menu) var(--ease),
+    border-color var(--dur-menu) var(--ease),
+    box-shadow var(--dur-menu) var(--ease);
+}
+
+/* Over the white homepage hero: no capsule, dark logo and links. The booking
+   button keeps its coral and sits over the harbour panel on the right. */
+.header[data-variant="open"] {
+  --logo-light-word: var(--harbour);
+  --nav-link: var(--text-2);
+  --nav-link-strong: var(--harbour);
+  --nav-hover-bg: rgb(11 57 84 / 0.06);
+  --nav-active-bg: rgb(11 57 84 / 0.08);
+  --nav-focus: var(--accent);
+  --nav-button-border: var(--line-strong);
+}
+
+.header[data-variant="open"] .capsule {
+  border-color: transparent;
+  background: transparent;
+  box-shadow: none;
 }
 
 .skip {
   position: absolute;
   left: var(--s-4);
   top: var(--s-3);
-  z-index: 30;
+  z-index: 50;
   padding: var(--s-2) var(--s-4);
-  border-radius: var(--r-control);
-  background: var(--harbour);
-  color: #fff;
+  border-radius: var(--r-pill);
+  background: #fff;
+  color: var(--harbour);
   font-size: var(--fs-ui);
+  font-weight: 600;
   opacity: 0;
   pointer-events: none;
   transform: translateY(-200%);

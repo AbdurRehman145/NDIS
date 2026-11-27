@@ -1,0 +1,64 @@
+.grid {
+  display: grid;
+  gap: var(--s-4);
+}
+
+.card {
+  display: grid;
+  align-content: start;
+  gap: var(--s-3);
+  padding: var(--s-7);
+  border: 1px solid var(--dark-card-line);
+  border-radius: var(--r-card);
+  background: var(--dark-card);
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.card:hover {
+  border-color: rgb(255 255 255 / 0.24);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--s-2);
+  border-radius: var(--r-control);
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.title {
+  color: var(--dark-text-1);
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.text {
+  color: var(--dark-text-2);
+  font-size: var(--fs-ui);
+  line-height: 1.5rem;
+}
+
+@media (min-width: 720px) {
+  .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 3 + 2 + 3 rhythm */
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  .card {
+    grid-column: span 2;
+  }
+
+  .card:nth-child(4),
+  .card:nth-child(5) {
+    grid-column: span 3;
+  }
+}

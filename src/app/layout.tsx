@@ -25,7 +25,7 @@ const organisation = {
   name: site.name,
   url: site.url,
   description: site.description,
-  areaServed: { "@type": "Country", name: "Australia" },
+  areaServed: ["Australia", "United States", "Canada"].map((name) => ({ "@type": "Country", name })),
   ...(site.email ? { email: site.email } : {}),
   ...(site.phone ? { telephone: site.phone } : {}),
 };

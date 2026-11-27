@@ -3,8 +3,10 @@
 import { useRouter } from "next/navigation";
 import { useState } from "react";
 import { site } from "@/config";
+import { getRegion, regions } from "@/content/regions";
 import { buttonClass } from "./Button";
 import { track } from "./calendly";
+import { useRegion } from "./RegionContext";
 import styles from "./ContactForm.module.css";
 
 type State = "idle" | "sending" | "error" | "unconnected";
@@ -12,6 +14,10 @@ type State = "idle" | "sending" | "error" | "unconnected";
 export function ContactForm() {
   const router = useRouter();
   const [state, setState] = useState<State>("idle");
+  const { region } = useRegion();
+  // Follows the page's country until the visitor picks one here
+  const [chosenCountry, setChosenCountry] = useState<string | null>(null);
+  const country = chosenCountry ?? getRegion(region).country;
 
   async function onSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
@@ -46,18 +52,35 @@ export function ContactForm() {
       </div>
       <div className={styles.pair}>
         <div className={styles.field}>
+          <label htmlFor="country">Country</label>
+          <select
+            id="country"
+            name="country"
+            value={country}
+            onChange={(e) => setChosenCountry(e.target.value)}
+            required
+          >
+            {regions.map((r) => (
+              <option key={r.id}>{r.country}</option>
+            ))}
+            <option>Other</option>
+          </select>
+        </div>
+        <div className={styles.field}>
           <label htmlFor="provider-type">Type of provider</label>
           <select id="provider-type" name="provider_type" defaultValue="" required>
             <option value="" disabled>
               Choose one
             </option>
-            <option>Support coordination</option>
-            <option>Plan management</option>
-            <option>Allied health</option>
-            <option>SIL or support work</option>
+            <option>Support coordination or case management</option>
+            <option>Plan management or fiscal intermediary</option>
+            <option>Allied health or therapy</option>
+            <option>Supported living, group home or home care</option>
             <option>Other</option>
           </select>
         </div>
+      </div>
+      <div className={styles.pair}>
         <div className={styles.field}>
           <label htmlFor="hours">Hours you might need</label>
           <select id="hours" name="hours" defaultValue="Not sure yet">

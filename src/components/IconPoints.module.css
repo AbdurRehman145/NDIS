@@ -1,0 +1,85 @@
+/* The rule and spacing sit on a wrapper: the global list reset would remove padding on the ul */
+.wrap {
+  padding-top: var(--s-10);
+  border-top: 1px solid var(--line-strong);
+}
+
+.list {
+  display: grid;
+  gap: var(--s-8);
+}
+
+.item {
+  display: grid;
+  align-content: start;
+  gap: var(--s-2);
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: var(--s-3);
+  border-radius: 50%;
+  background: var(--primary);
+  color: var(--on-primary);
+}
+
+.title {
+  color: var(--harbour);
+  font-size: 1.1875rem;
+  line-height: 1.625rem;
+}
+
+.text {
+  max-width: 26rem;
+  color: var(--text-2);
+  font-size: var(--fs-ui);
+  line-height: 1.5rem;
+}
+
+/* Phones: icon beside the text, so the four points stay compact */
+@media (max-width: 639px) {
+  .item {
+    grid-template-columns: 52px minmax(0, 1fr);
+    column-gap: var(--s-4);
+    row-gap: var(--s-1);
+  }
+
+  .icon {
+    grid-row: span 2;
+    margin-bottom: 0;
+  }
+}
+
+@media (min-width: 640px) {
+  .list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--s-10) var(--s-8);
+  }
+}
+
+/* One row of four, split by hairlines */
+@media (min-width: 1024px) {
+  .list {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0;
+  }
+
+  .item {
+    padding-inline: var(--s-8);
+  }
+
+  .item:first-child {
+    padding-left: 0;
+  }
+
+  .item:last-child {
+    padding-right: 0;
+  }
+
+  .item + .item {
+    border-left: 1px solid var(--line-strong);
+  }
+}

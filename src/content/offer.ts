@@ -31,7 +31,7 @@ export const reasons: Point[] = [
   { title: "Clear weekly updates", text: "You see what's done, what's in progress and what's waiting on you" },
   { title: "Flexible hours", text: "Start with 40 hours a month and change your plan as your workload does" },
   { title: "Privacy minded", text: "An NDA before any access, and only the access each task needs" },
-  { title: "Australian business hours", text: "Your assistant works Monday to Friday on a schedule agreed with you" },
+  { title: "Your business hours", text: "Your assistant works Monday to Friday in your time zone, on a schedule agreed with you" },
 ];
 
 /** What the hourly rate includes (Pricing). */
@@ -53,4 +53,63 @@ export const avoided = [
   "Payroll tax and workers compensation",
   "A desk, computer and equipment",
   "Paying for quiet weeks",
+];
+
+/** Icon names used by the homepage sections (lucide-react). */
+export type IconKey =
+  | "Receipt"
+  | "CalendarDays"
+  | "UserPlus"
+  | "FolderOpen"
+  | "FileText"
+  | "Inbox"
+  | "ShieldCheck"
+  | "Calculator"
+  | "BadgeCheck"
+  | "Monitor"
+  | "MessageSquareText"
+  | "PhoneCall"
+  | "Handshake"
+  | "Headset"
+  | "ListChecks"
+  | "CircleDollarSign"
+  | "RefreshCw"
+  | "CalendarRange";
+
+export type IconPoint = Point & { icon: IconKey; when?: string };
+
+/** Services grid on the homepage (3 + 2 + 3). */
+export const services: IconPoint[] = [
+  { icon: "Receipt", title: "Claims and invoicing", text: "NDIS and Medicaid claims, funder invoices, remittances and payment follow-up" },
+  { icon: "CalendarDays", title: "Rostering and scheduling", text: "Rosters, shift changes, timesheets, appointments and reminders" },
+  { icon: "UserPlus", title: "Intake and onboarding", text: "Referrals recorded, intake forms sent and missing paperwork chased" },
+  { icon: "FolderOpen", title: "Participant records and CRM", text: "Participant files, referral stages and task lists kept current, so your team always knows what needs doing next" },
+  { icon: "FileText", title: "Case notes and reports", text: "Progress notes, plan review reports and service agreements formatted in your templates, ready for sign-off" },
+  { icon: "Inbox", title: "Inbox and phone", text: "Emails sorted, routine replies drafted and urgent messages flagged" },
+  { icon: "ShieldCheck", title: "Compliance and audits", text: "Incident registers, screening records, policies and audit folders" },
+  { icon: "Calculator", title: "Bookkeeping", text: "Reconciliations and bookkeeping in Xero, MYOB or QuickBooks" },
+];
+
+/** The four cards beside the week board in "About us". */
+export const aboutPoints: IconPoint[] = [
+  { icon: "BadgeCheck", title: "Program know-how", text: "Trained in NDIS, Medicaid or provincial paperwork before day one" },
+  { icon: "ShieldCheck", title: "Privacy minded", text: "An NDA first, and only the access each task needs" },
+  { icon: "Monitor", title: "Your systems", text: "The tools you already use, under your policies" },
+  { icon: "MessageSquareText", title: "Weekly updates", text: "What's done and what's waiting on you" },
+];
+
+/** How it works, as a vertical timeline. */
+export const howSteps: IconPoint[] = [
+  { icon: "PhoneCall", when: "Day 1", title: "Free 30-minute call", text: "Tell us which tasks are taking your time and which systems you use. You get a cost estimate on the call" },
+  { icon: "Handshake", when: "Within 2 business days", title: "Proposal and NDA", text: "A written scope, hours and price, and an NDA (plus a HIPAA business associate agreement in the US) signed before anyone sees your systems" },
+  { icon: "Headset", when: "Week 2", title: "Meet your assistant", text: "We match an assistant trained for your type of practice and funding program, introduce you, and walk them through your workflows" },
+  { icon: "ListChecks", when: "Every week", title: "Handover and weekly updates", text: "Your assistant starts on the agreed tasks, and you get a short update every week" },
+];
+
+/** Commitments, with icons for the "Why work with us" timeline. */
+export const commitmentsWithIcons: IconPoint[] = [
+  { icon: "CircleDollarSign", title: "No setup or recruitment fees", text: "You pay your monthly plan and nothing else to get started" },
+  { icon: "Handshake", title: "Meet your assistant first", text: "We introduce you to the assistant we've matched before they start" },
+  { icon: "RefreshCw", title: "Free replacement", text: "If your assistant isn't the right fit, we match and train another at no cost" },
+  { icon: "CalendarRange", title: "Month to month", text: "No lock-in contract. Change your hours or stop with 30 days' notice" },
 ];

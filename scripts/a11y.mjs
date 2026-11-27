@@ -7,16 +7,6 @@ import { serve } from "./serve.mjs";
 
 const pages = [
   "/",
-  "/services/",
-  "/services/support-coordinators/",
-  "/services/plan-managers/",
-  "/services/allied-health/",
-  "/services/sil-providers/",
-  "/pricing/",
-  "/security/",
-  "/about/",
-  "/faq/",
-  "/contact/",
   "/thank-you/",
   "/privacy/",
   "/terms/",

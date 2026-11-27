@@ -1,0 +1,9 @@
+.group {
+  scroll-margin-top: var(--header-h);
+}
+
+.head {
+  display: grid;
+  justify-items: start;
+  align-content: start;
+}

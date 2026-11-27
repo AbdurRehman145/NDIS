@@ -45,7 +45,7 @@ export default function AccessibilityPage() {
           <h2>Tell us about a problem</h2>
           <p>
             If something on this website is hard to use, please let us know through{" "}
-            {site.email ? <a href={`mailto:${site.email}`}>{site.email}</a> : <a href="/contact/">our contact page</a>}.
+            {site.email ? <a href={`mailto:${site.email}`}>{site.email}</a> : <a href="/#contact">our contact form</a>}.
             We aim to reply within one business day.
           </p>
 

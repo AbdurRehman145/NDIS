@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import { money, pricing } from "@/config";
+import { money, pricing, type RegionId } from "@/config";
 import { CostCompare } from "./CostCompare";
 import styles from "./SavingsCalculator.module.css";
 
 /** Interactive version of the cost comparison: pick a local salary and the hours you need. */
-export function SavingsCalculator() {
-  const [salary, setSalary] = useState(pricing.localHire.salary);
+export function SavingsCalculator({ region = "au" }: { region?: RegionId }) {
+  const hire = pricing.regions[region].localHire;
+  const [salary, setSalary] = useState(hire.salary);
   const [hours, setHours] = useState(160);
 
   return (
@@ -17,18 +18,18 @@ export function SavingsCalculator() {
           <div className={styles.labelRow}>
             <label htmlFor="calc-salary">Local admin salary</label>
             <output htmlFor="calc-salary" className="num">
-              {money(salary)} a year
+              {money(salary, region)} a year
             </output>
           </div>
           <input
             id="calc-salary"
             type="range"
-            min={55000}
-            max={100000}
+            min={hire.min}
+            max={hire.max}
             step={1000}
             value={salary}
             onChange={(e) => setSalary(Number(e.target.value))}
-            aria-valuetext={`${money(salary)} a year`}
+            aria-valuetext={`${money(salary, region)} a year`}
             className={styles.range}
           />
         </div>
@@ -52,7 +53,7 @@ export function SavingsCalculator() {
         </fieldset>
       </div>
 
-      <CostCompare salary={salary} hours={hours} bare />
+      <CostCompare region={region} salary={salary} hours={hours} bare />
     </div>
   );
 }

@@ -1,0 +1,62 @@
+.list {
+  position: relative;
+  display: grid;
+  gap: var(--s-8);
+}
+
+/* The joining line, centred behind the 48px icon boxes */
+.list::before {
+  content: "";
+  position: absolute;
+  top: var(--s-6);
+  bottom: var(--s-6);
+  left: 23px;
+  width: 2px;
+  background: var(--line-strong);
+}
+
+.item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 48px 1fr;
+  gap: var(--s-5);
+  align-items: start;
+}
+
+.icon {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--r-control);
+  background: var(--card);
+  color: var(--accent);
+}
+
+.body {
+  display: grid;
+  gap: var(--s-1);
+  padding-top: 2px;
+}
+
+.when {
+  color: var(--accent);
+  font-size: var(--fs-small);
+  font-weight: 600;
+  line-height: 1.25rem;
+}
+
+.title {
+  color: var(--harbour);
+  font-size: var(--fs-h3);
+  line-height: 1.6rem;
+}
+
+.text {
+  color: var(--text-2);
+  font-size: var(--fs-ui);
+  line-height: 1.5rem;
+}

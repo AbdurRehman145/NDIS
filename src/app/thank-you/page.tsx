@@ -25,7 +25,7 @@ export default function ThankYouPage() {
       <ButtonLink href="/" variant="primary">
         Back to home
       </ButtonLink>
-      <ButtonLink href="/services/" variant="ghost">
+      <ButtonLink href="/#services" variant="ghost">
         Read about our services
       </ButtonLink>
     </PageHero>

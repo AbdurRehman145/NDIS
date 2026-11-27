@@ -9,12 +9,18 @@ const browser = await chromium.launch({ channel: "chrome" });
 try {
   const page = await browser.newPage({ viewport: { width: 1200, height: 630 }, deviceScaleFactor: 1 });
   await page.goto(base + "/", { waitUntil: "networkidle" });
-  // A tighter composition: headline, actions and the week board only
+  // A tighter composition: label, headline, actions and the photo collage,
+  // with the hero stretched to fill the whole 630px frame
   await page.addStyleTag({
     content: `
-      header, main > div, [class*="lede"], [class*="remittance"] { display: none !important; }
-      [data-remittance] { margin-bottom: 0 !important; }
-      main > section:first-child { padding-top: 64px !important; }
+      header, [class*="lede"], [class*="stats"] { display: none !important; }
+      main > section:first-child {
+        display: flex !important;
+        align-items: center;
+        min-height: 630px;
+        padding-top: 56px !important;
+        padding-bottom: 56px !important;
+      }
     `,
   });
   await page.evaluate(() => document.fonts.ready);

@@ -12,9 +12,9 @@ export const metadata = pageMeta({
 });
 
 const links = [
-  { href: "/services/", label: "Services", text: "What an assistant can take on", Icon: Compass },
-  { href: "/faq/", label: "FAQ", text: "Answers to common questions", Icon: CircleHelp },
-  { href: "/contact/", label: "Contact", text: "Book a free 30-minute call", Icon: PhoneCall },
+  { href: "/#services", label: "Services", text: "What an assistant can take on", Icon: Compass },
+  { href: "/#faq", label: "FAQ", text: "Answers to common questions", Icon: CircleHelp },
+  { href: "/#contact", label: "Contact", text: "Book a free 30-minute call", Icon: PhoneCall },
 ];
 
 export default function NotFound() {

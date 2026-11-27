@@ -4,7 +4,9 @@ import styles from "./PageHero.module.css";
 type Props = {
   title: string;
   lead?: string;
-  /** Small link above the title, for example back to Services. */
+  /** Small pill label above the title. */
+  eyebrow?: string;
+  /** Pill label that links back up, for example to Services. Replaces the eyebrow. */
   crumb?: { href: string; label: string };
   /** Shown above the title, for example a tick badge. */
   icon?: React.ReactNode;
@@ -20,17 +22,23 @@ type Props = {
 
 const i = (n: number) => ({ "--i": n }) as React.CSSProperties;
 
-/** Every inner page opens with this sky band. */
-export function PageHero({ title, lead, crumb, icon, children, below, visual, compact = false }: Props) {
+/** Every inner page opens with this dark harbour band under the floating navigation. */
+export function PageHero({ title, lead, eyebrow, crumb, icon, children, below, visual, compact = false }: Props) {
   return (
-    <section className={styles.hero} data-compact={compact || undefined} aria-labelledby="page-title">
+    <section
+      className={`surface-dark ${styles.hero}`}
+      data-compact={compact || undefined}
+      aria-labelledby="page-title"
+    >
       <div className={`container ${styles.grid}`} data-visual={visual ? "" : undefined}>
         <div className={styles.copy}>
           {icon && <div className="rise">{icon}</div>}
-          {crumb && (
-            <p className={`${styles.crumb} rise`}>
-              <Link href={crumb.href}>{crumb.label}</Link>
-            </p>
+          {crumb ? (
+            <Link href={crumb.href} className={`eyebrow ${styles.crumb} rise`}>
+              {crumb.label}
+            </Link>
+          ) : (
+            eyebrow && <p className="eyebrow rise">{eyebrow}</p>
           )}
           <h1 id="page-title" className={`${styles.title} rise`} style={i(1)}>
             {title}

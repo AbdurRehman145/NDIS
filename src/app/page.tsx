@@ -1,208 +1,233 @@
 import { ArrowRight } from "lucide-react";
 import Link from "next/link";
-import { BookingButton } from "@/components/BookingButton";
-import { ButtonLink } from "@/components/Button";
-import { CtaBand } from "@/components/CtaBand";
+import { CalendlyInline } from "@/components/CalendlyInline";
+import { ClientLogos } from "@/components/ClientLogos";
+import { ContactForm } from "@/components/ContactForm";
 import { Faq, FaqSchema } from "@/components/Faq";
-import { PlanCards } from "@/components/PlanCards";
-import { ProfileCard } from "@/components/ProfileCard";
-import { PointList } from "@/components/PointList";
-import { StatStrip } from "@/components/StatStrip";
-import { ProviderTiles } from "@/components/ProviderTiles";
+import { Hero } from "@/components/Hero";
+import { IconPoints } from "@/components/IconPoints";
+import { LogoCarousel } from "@/components/LogoCarousel";
+import { Photo } from "@/components/Photo";
+import { Pricing } from "@/components/Pricing";
+import { Programs } from "@/components/Programs";
+import { ProviderTabs } from "@/components/ProviderTabs";
+import { RegionProvider } from "@/components/RegionContext";
 import { Safeguards } from "@/components/Safeguards";
-import { Steps } from "@/components/Steps";
-import { TaskCards } from "@/components/TaskCards";
-import { SoftwareList } from "@/components/SoftwareList";
+import { ServiceGrid } from "@/components/ServiceGrid";
 import { Testimonials } from "@/components/Testimonials";
-import { WeekBoard } from "@/components/WeekBoard";
-import { pricing, site } from "@/config";
+import { Timeline } from "@/components/Timeline";
+import { site } from "@/config";
 import { homeFaqs } from "@/content/faq";
-import { commitments } from "@/content/offer";
-import { homeBoard } from "@/content/services";
+import { aboutPoints, howSteps, services } from "@/content/offer";
 import { pageMeta } from "@/lib/meta";
-import s from "@/styles/sections.module.css";
 import styles from "./Home.module.css";
 
 export const metadata = pageMeta({ path: "/", description: site.description });
 
-const i = (n: number) => ({ "--i": n }) as React.CSSProperties;
+// Commitments, each led by its figure. To confirm with the client (CONTENT-TODO.md).
+const callSteps = [
+  { title: "We reply within one business day", text: "With a few times for a call, or a booking link" },
+  { title: "Free 30-minute call", text: "We map your tasks and systems, and give you a cost estimate on the call" },
+  { title: "Written proposal", text: "Scope, hours and price in writing, with an NDA ready to sign and no obligation" },
+];
 
+// Section order: promise (hero), why it works (about), the offer (services,
+// software), fit (provider types, then funding programs and countries),
+// getting started (how it works, security), cost (pricing), questions (FAQ)
+// and the close (contact). NDIS first; the US and Canada are covered in
+// Programs and Pricing.
 export default function HomePage() {
   return (
-    <>
-      {/* 1. Hero, on sky */}
-      <section className={styles.hero} aria-labelledby="hero-title">
-        <div className={`container ${styles.heroGrid}`}>
-          <div className={styles.heroCopy}>
-            <h1 id="hero-title" className={`${styles.heroTitle} rise`}>
-              NDIS admin, <em>handled</em> by a virtual assistant trained for it
-            </h1>
-            <p className={`${styles.lede} rise`} style={i(1)}>
-              A dedicated assistant takes on your claims, rostering, case notes and intake, working in your own systems
-              during Australian business hours, so your team gets its time back for participants
-            </p>
-            <div className={`${styles.actions} rise`} style={i(2)}>
-              <BookingButton label="Book a free 30-minute call" />
-              <ButtonLink href="/pricing/#calculator" variant="ghost">
-                Work out your savings
-              </ButtonLink>
+    <RegionProvider>
+      {/* 1. Hero: copy on white, a harbour panel on the right, photo collage across both */}
+      <Hero />
+
+      {/* 2. About: heading and intro side by side, four open points below, client logos once supplied */}
+      <section id="about" className="section surface-light" aria-labelledby="about-title">
+        <div className="container">
+          <div className={styles.aboutHead}>
+            <h2 id="about-title" className={`h2 ${styles.aboutTitle}`}>
+              Admin help that works the way your team does
+            </h2>
+            <div className={styles.aboutIntro}>
+              <p className="lead">A dedicated assistant who knows your paperwork and works inside your systems</p>
+              <Link href="/#how" className="text-link">
+                See how it works
+                <ArrowRight size={16} strokeWidth={1.75} aria-hidden="true" />
+              </Link>
             </div>
           </div>
-          <div className={`${styles.heroVisual} rise`} style={i(2)}>
-            <WeekBoard board={homeBoard} remittance />
-          </div>
+          <IconPoints items={aboutPoints} />
+          <ClientLogos />
         </div>
       </section>
 
-      {/* 2. Four numbers, overlapping the hero */}
-      <StatStrip />
+      {/* 3. Services: dark band, 3 + 2 + 3 grid */}
+      <section id="services" className="section surface-dark" aria-labelledby="services-title">
+        <div className="container">
+          <div className="section-head" data-align="center">
+            <h2 id="services-title" className="h2">
+              Hand over the admin that fills your week
+            </h2>
+            <p className="lead">Pick the tasks you want off your plate</p>
+          </div>
+          <ServiceGrid items={services} />
+        </div>
+      </section>
 
-      {/* 3. Who we work with */}
-      <section className="section" aria-labelledby="who-title">
+      {/* 4. Software: a sliding row of logos */}
+      <section id="software" className="section surface-light" aria-labelledby="software-title">
+        <div className="container">
+          <div className="section-head" data-align="center">
+            <h2 id="software-title" className="h2">
+              Trained in the systems you already use
+            </h2>
+            <p className="lead">No new tools for your team to learn</p>
+          </div>
+        </div>
+        <LogoCarousel />
+      </section>
+
+      {/* 5. Provider types as tabs, with the admin each one hands over */}
+      <section id="providers" className="section" aria-labelledby="who-title">
         <div className="container">
           <div className="section-head">
             <h2 id="who-title" className="h2">
-              Who we work with
+              Built for every kind of provider
             </h2>
-            <p className="lead">Each type of provider has its own paperwork, and your assistant is trained in yours</p>
+            <p className="lead">Your assistant is trained in your kind of paperwork</p>
           </div>
-          <ProviderTiles photos />
+          <ProviderTabs />
         </div>
       </section>
 
-      {/* 4. Tasks */}
-      <section className={`section ${s.band}`} aria-labelledby="tasks-title">
+      {/* 6. Programs: one ruled row per country, the NDIS first */}
+      <section id="programs" className="section surface-light" aria-labelledby="programs-title">
         <div className="container">
           <div className="section-head">
-            <h2 id="tasks-title" className="h2">
-              What your assistant takes off your desk
+            <h2 id="programs-title" className="h2">
+              Trained in the program that funds your work
             </h2>
-            <p className="lead">We agree the exact list with you before your assistant starts</p>
+            <p className="lead">The NDIS is our focus, with US and Canadian programs covered too</p>
           </div>
-          <TaskCards />
-          <SoftwareList />
+          <Programs />
         </div>
       </section>
 
-      {/* 5. Example assistant */}
-      <section className="section" aria-labelledby="assistant-title">
-        <div className={`container ${s.split}`}>
-          <div className={s.splitCopy}>
-            <h2 id="assistant-title" className="h2">
-              Every assistant is trained in NDIS admin before they start
-            </h2>
-            <p className={s.body}>
-              We recruit for admin experience, then train each assistant in the NDIS Pricing Arrangements, claiming,
-              record keeping and privacy before they&apos;re matched with a provider. A team lead reviews their work
-              through the first month.
-            </p>
-            <p className={s.body}>
-              You work with the same assistant every week, so they learn your participants&apos; files, your systems and
-              the way your team likes things done. You meet them before they start.
-            </p>
-            <div>
-              <ButtonLink href="/contact/" variant="secondary">
-                Ask to see example profiles
-              </ButtonLink>
-            </div>
-          </div>
-          <ProfileCard />
-        </div>
-      </section>
-
-      {/* 6. How it works */}
-      <section className={`section ${s.band}`} style={{ "--ring": "var(--band)" } as React.CSSProperties} aria-labelledby="how-title">
+      {/* 7. How it works: photo beside a timeline */}
+      <section id="how" className="section" aria-labelledby="how-title">
         <div className="container">
-          <div className="section-head">
+          <div className="section-head" data-align="center">
             <h2 id="how-title" className="h2">
-              How it works
+              From first call to first day in about two weeks
             </h2>
-            <p className="lead">Most providers go from the first call to a working assistant in about two weeks</p>
+            <p className="lead">Four steps from first call to handover</p>
           </div>
-          <Steps />
+          <div className={styles.howGrid}>
+            <Photo id="headset" ratio="4 / 5" sizes="(min-width: 1024px) 480px, 92vw" className={styles.howPhoto} />
+            <Timeline items={howSteps} />
+          </div>
         </div>
       </section>
 
-      {/* 6b. Start without the risk */}
-      <section className="section" aria-labelledby="risk-title">
-        <div className={`container ${s.split}`}>
-          <div className={s.splitCopy}>
-            <h2 id="risk-title" className="h2">
-              Start without the risk
-            </h2>
-            <p className={s.body}>
-              Trying an assistant shouldn&apos;t cost you a recruitment fee or a long contract. You pay your monthly plan
-              and nothing else, and you can stop with 30 days&apos; notice.
-            </p>
-          </div>
-          <PointList items={commitments} columns={1} />
-        </div>
-      </section>
-
-      {/* 7. Security, dark harbour band */}
-      <section className={`section ${styles.dark}`} aria-labelledby="security-title">
-        <div className="container">
-          <div className="section-head">
+      {/* 8. Security: heading left, six safeguard cards right */}
+      <section id="security" className="section surface-light" aria-labelledby="security-title">
+        <div className={`container ${styles.securityGrid}`}>
+          <div className={styles.securityCopy}>
             <h2 id="security-title" className="h2">
               Participant information stays protected
             </h2>
-            <p className="lead">Your assistant works inside your systems, with access you control</p>
+            <p className="lead">Access you control, under the privacy law that applies to you</p>
           </div>
-          <Safeguards tone="dark" />
-          <p className={styles.darkMore}>
-            <Link href="/security/" className={styles.darkLink}>
-              How we protect participant information
-              <ArrowRight size={16} strokeWidth={1.75} aria-hidden="true" />
-            </Link>
-          </p>
+          <Safeguards />
         </div>
       </section>
 
-      {/* 8. Pricing */}
-      <section className="section" aria-labelledby="pricing-title">
+      {/* 9. Pricing: country switcher, plans and the savings calculator */}
+      <section id="pricing" className="section" aria-labelledby="pricing-title">
         <div className="container">
-          <div className="section-head">
-            <h2 id="pricing-title" className="h2">
-              One hourly rate, no extra fees
-            </h2>
-            <p className="lead">
-              Recruitment, training, supervision and cover are included, and you can change your hours as your workload
-              does
-            </p>
-          </div>
-          <PlanCards />
-          <div className={styles.pricingNote}>
-            <p>Prices in Australian dollars, {pricing.gstNote}</p>
-            <Link href="/pricing/#calculator" className="text-link">
-              Work out your savings
-              <ArrowRight size={16} strokeWidth={1.75} aria-hidden="true" />
-            </Link>
-          </div>
+          <Pricing />
         </div>
       </section>
 
-      {/* 9. Testimonials (hidden until real ones exist) */}
-      <Testimonials />
-
-      {/* 10. FAQ */}
-      <section className={`section ${s.band}`} aria-labelledby="faq-title">
-        <div className={`container ${s.faqGrid}`}>
-          <div className={s.faqHead}>
-            <h2 id="faq-title" className="h2">
-              Questions providers ask
-            </h2>
-            <Link href="/faq/" className="text-link">
-              All questions
-              <ArrowRight size={16} strokeWidth={1.75} aria-hidden="true" />
-            </Link>
+      {/* 10. FAQ beside a photo */}
+      <section id="faq" className="section surface-light" aria-labelledby="faq-title">
+        <div className={`container ${styles.faqGrid}`}>
+          <div className={styles.faqCopy}>
+            <div className="section-head" style={{ marginBottom: "var(--s-8)" }}>
+              <h2 id="faq-title" className="h2">
+                Questions providers ask
+              </h2>
+              <p className="lead">Quick answers before you book a call</p>
+            </div>
+            <Faq items={homeFaqs} />
           </div>
-          <Faq items={homeFaqs} />
+          <Photo id="time-together" ratio="4 / 5" sizes="(min-width: 1024px) 460px, 92vw" className={styles.faqPhoto} />
         </div>
         <FaqSchema items={homeFaqs} />
       </section>
 
-      {/* 11. Closing call to action, coral */}
-      <CtaBand spaced />
-    </>
+      {/* 11. Testimonials (hidden until real ones exist) */}
+      <Testimonials />
+
+      {/* 12. Contact: the closing call to action and the form together */}
+      <section id="contact" className="section" aria-labelledby="contact-title">
+        <div className={`container ${styles.contactGrid}`}>
+          <div className={styles.contactCopy}>
+            <div className="section-head" style={{ marginBottom: "var(--s-8)" }}>
+              <h2 id="contact-title" className="h2">
+                Ready to hand over your admin?
+              </h2>
+              <p className="lead">Tell us what you need, and we&apos;ll set up a free 30-minute call</p>
+            </div>
+            <div className={styles.callSteps}>
+              <p className={styles.listTitle}>What happens next</p>
+              <ol role="list" className={styles.stepList}>
+                {callSteps.map((step, n) => (
+                  <li key={step.title}>
+                    <span className={`${styles.stepNumber} num`} aria-hidden="true">
+                      {n + 1}
+                    </span>
+                    <div>
+                      <p className={styles.stepTitle}>{step.title}</p>
+                      <p className={styles.stepText}>{step.text}</p>
+                    </div>
+                  </li>
+                ))}
+              </ol>
+              <dl className={styles.details}>
+                <div>
+                  <dt>Hours</dt>
+                  <dd>{site.hours}</dd>
+                </div>
+                {site.email && (
+                  <div>
+                    <dt>Email</dt>
+                    <dd>
+                      <a href={`mailto:${site.email}`}>{site.email}</a>
+                    </dd>
+                  </div>
+                )}
+                {site.phone && (
+                  <div>
+                    <dt>Phone</dt>
+                    <dd>
+                      <a href={`tel:${site.phone.replace(/\s/g, "")}`}>{site.phone}</a>
+                    </dd>
+                  </div>
+                )}
+              </dl>
+            </div>
+          </div>
+          <div className={styles.formCol}>
+            <CalendlyInline />
+            <div className={styles.formCard}>
+              <h3 className={styles.formTitle}>Send us a message</h3>
+              <ContactForm />
+            </div>
+          </div>
+        </div>
+      </section>
+    </RegionProvider>
   );
 }

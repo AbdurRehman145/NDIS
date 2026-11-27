@@ -1,11 +1,10 @@
 .hero {
-  padding-block: var(--s-12) var(--s-16);
-  background: var(--sky);
-  color: var(--harbour);
+  padding-top: calc(var(--header-h) + var(--s-12));
+  padding-bottom: var(--s-16);
 }
 
 .hero[data-compact] {
-  padding-block: var(--s-12);
+  padding-bottom: var(--s-12);
 }
 
 .grid {
@@ -21,26 +20,20 @@
 }
 
 .crumb {
-  font-size: var(--fs-small);
-  font-weight: 600;
-  line-height: 1.25rem;
+  transition: background-color var(--dur-fast) var(--ease);
 }
 
-.crumb a {
-  color: var(--accent);
-  text-decoration: underline;
-  text-decoration-color: transparent;
-  text-underline-offset: 4px;
-  transition: text-decoration-color var(--dur-fast) var(--ease);
+.crumb:hover {
+  background: rgb(255 255 255 / 0.12);
 }
 
-.crumb a:hover {
-  text-decoration-color: currentColor;
+.crumb:focus-visible {
+  outline-color: #fff;
 }
 
 .title {
   max-width: 20ch;
-  color: var(--harbour);
+  color: var(--dark-text-1);
   font-size: var(--fs-h1-page);
   line-height: 1.08;
   letter-spacing: -0.03em;
@@ -48,7 +41,7 @@
 
 .lead {
   max-width: 38rem;
-  color: var(--hero-muted);
+  color: var(--dark-text-2);
   font-size: var(--fs-lead);
   line-height: 1.8rem;
 }
@@ -79,26 +72,31 @@
   align-items: center;
   min-height: 40px;
   padding-inline: var(--s-4);
-  border: 1px solid rgb(11 57 84 / 0.16);
-  border-radius: 999px;
-  background: rgb(255 255 255 / 0.7);
-  color: var(--harbour);
+  border: 1px solid rgb(255 255 255 / 0.18);
+  border-radius: var(--r-pill);
+  background: rgb(255 255 255 / 0.06);
+  color: #fff;
   font-size: var(--fs-small);
   font-weight: 600;
   transition: background-color var(--dur-fast) var(--ease);
 }
 
 .jump a:hover {
-  background: #fff;
+  background: rgb(255 255 255 / 0.12);
+}
+
+.jump a:focus-visible {
+  outline-color: #fff;
 }
 
 @media (min-width: 1024px) {
   .hero {
-    padding-block: var(--s-16) var(--s-20);
+    padding-top: calc(var(--header-h) + var(--s-16));
+    padding-bottom: var(--s-20);
   }
 
   .hero[data-compact] {
-    padding-block: var(--s-14);
+    padding-bottom: var(--s-14);
   }
 
   .grid[data-visual] {
