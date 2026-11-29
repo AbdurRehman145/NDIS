@@ -29,9 +29,10 @@ export function ProviderTabs() {
 
   function onKeyDown(e: React.KeyboardEvent, i: number) {
     const last = providers.length - 1;
+    // Up and down too: on phones the tabs stack in one column
     const next =
-      e.key === "ArrowRight" ? (i === last ? 0 : i + 1) :
-      e.key === "ArrowLeft" ? (i === 0 ? last : i - 1) :
+      e.key === "ArrowRight" || e.key === "ArrowDown" ? (i === last ? 0 : i + 1) :
+      e.key === "ArrowLeft" || e.key === "ArrowUp" ? (i === 0 ? last : i - 1) :
       e.key === "Home" ? 0 :
       e.key === "End" ? last : null;
     if (next === null) return;

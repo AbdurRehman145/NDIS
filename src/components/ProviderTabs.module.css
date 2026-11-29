@@ -102,6 +102,45 @@
   border-radius: var(--s-4);
 }
 
+/* Phones: one full-width pill per row, so long labels never spill out of the pill */
+@media (max-width: 559px) {
+  .tablist {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--s-2);
+  }
+
+  .tab {
+    min-height: 60px;
+    padding: var(--s-2) var(--s-5) var(--s-2) var(--s-2);
+  }
+
+  .circle {
+    width: 44px;
+    height: 44px;
+  }
+
+  .circle svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .panel {
+    padding: var(--s-5);
+  }
+
+  /* One step below the section heading it sits under */
+  .title {
+    font-size: 1.5rem;
+  }
+}
+
+/* Below the side-by-side layout the photo spans the panel, so crop it wide, not tall */
+@media (max-width: 899px) {
+  .photo :global(img) {
+    aspect-ratio: 3 / 2;
+  }
+}
+
 @media (min-width: 900px) {
   .tablist {
     grid-template-columns: repeat(4, minmax(0, 1fr));

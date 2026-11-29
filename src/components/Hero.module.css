@@ -214,8 +214,10 @@
     width: 100%;
   }
 
+  /* Each figure stays on one line, down to 320px screens */
   .statFigure {
-    font-size: 1.625rem;
+    font-size: clamp(1.375rem, 0.875rem + 2.6vw, 1.625rem);
+    white-space: nowrap;
   }
 
   .statLabel {

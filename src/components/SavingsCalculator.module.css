@@ -47,6 +47,14 @@
 .labelRow output {
   color: var(--harbour);
   font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Phones: slimmer padding leaves more room for the figures */
+@media (max-width: 479px) {
+  .card {
+    padding: var(--s-5);
+  }
 }
 
 .range {

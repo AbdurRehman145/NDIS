@@ -60,6 +60,18 @@
   color: #fff;
 }
 
+/* Small phones: each option takes the width of its name, so
+   "United States" stays on one line */
+@media (max-width: 419px) {
+  .segments {
+    grid-template-columns: repeat(3, auto);
+  }
+
+  .segment span {
+    white-space: nowrap;
+  }
+}
+
 .segment input:not(:checked):hover + span {
   color: var(--harbour);
 }

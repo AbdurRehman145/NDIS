@@ -149,6 +149,23 @@
   min-width: 0;
 }
 
+/* Phones and tablets: the photos span the full width, so crop them wide
+   instead of 4:5, which made each one taller than the screen */
+@media (max-width: 1023px) {
+  .howPhoto img,
+  .faqPhoto img {
+    aspect-ratio: 3 / 2;
+  }
+}
+
+/* Phones: slimmer card padding leaves more room for the text */
+@media (max-width: 479px) {
+  .callSteps,
+  .formCard {
+    padding: var(--s-5);
+  }
+}
+
 @media (min-width: 1024px) {
   .aboutHead {
     grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);

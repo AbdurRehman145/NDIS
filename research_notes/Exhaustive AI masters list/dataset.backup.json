@@ -1,0 +1,1379 @@
+{
+  "programs": [
+    {
+      "program": "MSc Computer Science (Informatik)",
+      "institution": "Technische Universität Berlin",
+      "city": "Berlin",
+      "state": "Berlin",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "No non-EU tuition at TU Berlin and no fee proposal in Berlin, so risk is low; only a semester contribution of roughly €310–380.",
+      "research_level": "Strong",
+      "research_point": "Inside Berlin's ELLIS unit and home of BIFOLD, one of Germany's national AI competence centres; the 'cognitive systems' study area is the AI route.",
+      "url": "https://www.tu.berlin/en/studying/study-programs/all-programs-offered/study-course/computer-science-informatik-m-sc/"
+    },
+    {
+      "program": "MSc Computer Science (Intelligence Engineering track)",
+      "institution": "Hamburg University of Technology (TUHH)",
+      "city": "Hamburg",
+      "state": "Hamburg",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "No non-EU tuition and no fee proposal in Hamburg, so risk is low; semester contribution about €390 including a transit ticket.",
+      "research_level": "Limited",
+      "research_point": "The Intelligence Engineering track covers big data and machine learning, but the notes name no dedicated AI institute and place TUHH in the region's third research tier.",
+      "url": "https://www.tuhh.de/tuhh/en/studying/before-studying/degree-courses/masters-programs/computer-science"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "Paderborn University",
+      "city": "Paderborn",
+      "state": "North Rhine-Westphalia",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €330 semester contribution incl. Deutschlandticket); NRW's higher-education law in force since 4 Aug 2026 has no non-EU fees, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "Co-founded the Joint AI Institute with Bielefeld in 2020, building on Bielefeld's CITEC cluster.",
+      "url": "https://www.cs.uni-paderborn.de/en/studies/getting-started/information-for-international-students"
+    },
+    {
+      "program": "MSc Artificial Intelligence and Data Science",
+      "institution": "University of Kassel",
+      "city": "Kassel",
+      "state": "Hesse",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "Hesse charges non-EU students no tuition and has no fee proposal, so risk is low; this new programme expects its first intake in SS 2027.",
+      "research_level": "Moderate",
+      "research_point": "Founding hessian.AI member; the Intelligent Embedded Systems group puts machine learning at the centre (organic computing, technical data analytics).",
+      "url": "https://www.uni-kassel.de/uni/en/study/artificial-intelligence-and-data-science-master"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "University of Kassel",
+      "city": "Kassel",
+      "state": "Hesse",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "No non-EU tuition in Hesse (€0 per a May 2026 tracker) and no fee proposals, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "hessian.AI member; the Computational Intelligence & Data Analytics (CIDA) specialisation connects to the ML-focused Intelligent Embedded Systems group.",
+      "url": "https://www.uni-kassel.de/uni/en/study/computer-science-masters.html"
+    },
+    {
+      "program": "MSc Web and Data Science",
+      "institution": "University of Koblenz",
+      "city": "Koblenz",
+      "state": "Rhineland-Palatinate",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €350 semester fee); Rhineland-Palatinate has no non-EU fee proposal and recently abolished second-degree fees, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "WeST institute (Semantic Web, information retrieval, web engineering) with human-centred AI and data science under Frank Hopfgartner; notes rate it moderate-to-limited as a single institute.",
+      "url": "https://www.uni-koblenz.de/en/degree-programs/web-and-data-science-master-of-science"
+    },
+    {
+      "program": "MSc Artificial Intelligence",
+      "institution": "Julius-Maximilians-Universität Würzburg (JMU)",
+      "city": "Würzburg",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition now, but moderate risk: a CSU higher-education working group proposes a mandatory ≥€1,000/semester non-EU fee at all Bavarian state institutions (not yet a bill).",
+      "research_level": "Strong",
+      "research_point": "CAIDAS (30 chairs, self-reported CSRankings AI top-10 in Germany 2017–2023, three NeurIPS 2026 papers) set up the ELLIS Unit Franconia with FAU and UTN.",
+      "url": "https://www.informatik.uni-wuerzburg.de/en/studies/degree-programmes/master-artificial-intelligence/application/"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "Julius-Maximilians-Universität Würzburg (JMU)",
+      "city": "Würzburg",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition now, but moderate risk: a CSU higher-education working group proposes a mandatory ≥€1,000/semester non-EU fee at all Bavarian state institutions (not yet a bill).",
+      "research_level": "Strong",
+      "research_point": "CAIDAS, Würzburg's AI and data-science centre with 30 chairs and a self-reported CSRankings AI top-10 place, plus the ELLIS Unit Franconia with FAU and UTN.",
+      "url": "https://www.informatik.uni-wuerzburg.de/en/studies/degree-programmes/master-computer-science"
+    },
+    {
+      "program": "MSc Artificial Intelligence Engineering",
+      "institution": "University of Passau",
+      "city": "Passau",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Moderate",
+      "fee_point": "Passau says it is not planning non-EU tuition, but a CSU working-group proposal for a mandatory ≥€1,000/semester Bavarian fee keeps risk moderate.",
+      "research_level": "Limited",
+      "research_point": "The notes found no named AI research centre or ranking for Passau and judge its research visibility below TUM, FAU and JMU.",
+      "url": "https://www.uni-passau.de/en/msc-ai-eng/faq-msc-aie"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "University of Passau",
+      "city": "Passau",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Moderate",
+      "fee_point": "Passau says it is not planning non-EU tuition, but a CSU working-group proposal for a mandatory ≥€1,000/semester Bavarian fee keeps risk moderate.",
+      "research_level": "Limited",
+      "research_point": "The notes found no named AI research centre or ranking for Passau and judge its research visibility below TUM, FAU and JMU.",
+      "url": "https://www.uni-passau.de/en/msc-computer-science"
+    },
+    {
+      "program": "MSc Data Science (ML/AI specialisation taught in English)",
+      "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+      "city": "Erlangen",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Already charging",
+      "fee_point": "FAU charges newly enrolled non-EU students from SS 2027 (€1,000–6,000 per semester by programme; the Data Science amount is unpublished), so WS 2027/28 entrants pay.",
+      "research_level": "Strong",
+      "research_point": "Andreas Maier's Pattern Recognition Lab (ML, medical imaging, generative AI), an ELLIS Unit Franconia partner, and co-runner of the Elite Master AI in Biomedicine with TUM.",
+      "url": "https://www.doc.zuv.fau.de//L1/PO/Nat/Data_Science/englisch/FPODataScience_20260305_en.pdf"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "University of Augsburg",
+      "city": "Augsburg",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition now, but moderate risk: a CSU higher-education working group proposes a mandatory ≥€1,000/semester non-EU fee at all Bavarian state institutions (not yet a bill).",
+      "research_level": "Moderate",
+      "research_point": "Elisabeth André's Chair for Human-Centered AI (Leibniz Prize 2021) works on intelligent user interfaces, virtual agents and social computing.",
+      "url": "https://www.daad.de/en/studying-in-germany/universities/all-degree-programmes/detail/university-of-augsburg-data-science-w73001?hec-id=w73001"
+    },
+    {
+      "program": "MSc Computer and Information Science (Data Science profile)",
+      "institution": "University of Konstanz",
+      "city": "Konstanz",
+      "state": "Baden-Württemberg",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester under Baden-Württemberg's state fee for non-EU students; the May 2026 coalition only promised to 'review' it, so plan on paying.",
+      "research_level": "Limited",
+      "research_point": "Konstanz is not an ELLIS site and the notes name no AI institute; CIS profiles lean to data science, visual computing and interactive systems rather than core ML.",
+      "url": "https://uni-konstanz.de/en/study/before-you-study/study-programmes/detail/computer-and-information-science"
+    },
+    {
+      "program": "MSc Cognitive Systems",
+      "institution": "Ulm University",
+      "city": "Ulm",
+      "state": "Baden-Württemberg",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester for non-EU students (plus €182 contribution) under Baden-Württemberg's fee; the May 2026 coalition is only reviewing it.",
+      "research_level": "Moderate",
+      "research_point": "Linked to the Institute of Neural Information Processing (ML systems, neuromorphic hardware, robots); Ulm is not an ELLIS site.",
+      "url": "https://www.uni-ulm.de/en/study/application-and-enrolment/masters-programmes/cognitive-systems-master/"
+    },
+    {
+      "program": "MSc Neurorobotics",
+      "institution": "Chemnitz University of Technology",
+      "city": "Chemnitz",
+      "state": "Saxony",
+      "type": "University",
+      "tier": "Safe",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition (€341.40 semester fee); Saxon law permits non-EU fees but universities don't use them and the AfD bill stalled, so risk is low–moderate.",
+      "research_level": "Moderate",
+      "research_point": "Fred Hamker's Chair of AI (BCCN Berlin affiliate), the Neurorobotics chair (Röhrbein) and the MeTech 'Cognitive AI & Neurorobotics' area; no DFKI or ELLIS presence.",
+      "url": "https://www.tu-chemnitz.de/informatik/studium/studiengaenge/ma_neurorobotik.php.en"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "Kiel University of Applied Sciences (FH Kiel)",
+      "city": "Kiel",
+      "state": "Schleswig-Holstein",
+      "type": "University of Applied Sciences",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (€397.70 semester fee); Schleswig-Holstein has no non-EU fee proposal, only a new €60 administrative fee, so risk is low.",
+      "research_level": "Limited",
+      "research_point": "Applied, teaching-focused university of applied sciences; the notes name no AI research institute.",
+      "url": "https://www.haw-kiel.de/en/degree-courses/courses/computer-science/"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "Kiel University of Applied Sciences (FH Kiel)",
+      "city": "Kiel",
+      "state": "Schleswig-Holstein",
+      "type": "University of Applied Sciences",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition; Schleswig-Holstein has no non-EU fee proposal, only a new €60 administrative fee, so risk is low.",
+      "research_level": "Limited",
+      "research_point": "Applied, teaching-focused university of applied sciences; the notes name no AI research institute.",
+      "url": "https://www.haw-kiel.de/en/degree-courses/courses/data-science/"
+    },
+    {
+      "program": "MSc Applied Computer Science",
+      "institution": "Schmalkalden University of Applied Sciences",
+      "city": "Schmalkalden",
+      "state": "Thuringia",
+      "type": "University of Applied Sciences",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition; Thuringia's AfD fee bill (€1,500–5,000) was refused committee referral in May 2026, so risk is low.",
+      "research_level": "Limited",
+      "research_point": "Teaching-focused UAS with a Knowledge Engineering & Data Science (ML) focus area, but the notes name no AI research institute.",
+      "url": "https://www.hs-schmalkalden.de/studium/studienangebot-hs-schmalkalden/master-studiengaenge/applied-computer-science-msc"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "Technische Hochschule Bingen",
+      "city": "Bingen am Rhein",
+      "state": "Rhineland-Palatinate",
+      "type": "University of Applied Sciences",
+      "tier": "Safe",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €240 semester fee) and no non-EU fee proposal in Rhineland-Palatinate, so risk is low.",
+      "research_level": "Limited",
+      "research_point": "Teaching-focused UAS with a compulsory AI module and computer vision, NLP, data-mining and mobile-robotics electives, but no research institute named.",
+      "url": "https://www.th-bingen.de/en/studium/master/computer-science"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "RWTH Aachen University",
+      "city": "Aachen",
+      "state": "North Rhine-Westphalia",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition or application fee (about €400 contribution); RWTH lobbied for €3,000–5,000 non-EU fees, but NRW's August 2026 law excluded them.",
+      "research_level": "Strong",
+      "research_point": "Rated Strong in the notes as a top-tier technical university; the ELLIS network lists an NRW regional unit, though no RWTH AI ranking was retrieved.",
+      "url": "https://sc.informatik.rwth-aachen.de/en/?p=14325"
+    },
+    {
+      "program": "MSc Human-Centred Intelligent Systems (taught at b-it Bonn)",
+      "institution": "RWTH Aachen University",
+      "city": "Bonn",
+      "state": "North Rhine-Westphalia",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €360 semester fee); NRW's new higher-education law, in force since 4 Aug 2026, has no non-EU fees despite RWTH's lobbying.",
+      "research_level": "Strong",
+      "research_point": "Research lab courses at Fraunhofer IAIS and Fraunhofer FIT through b-it Bonn, within the ELLIS NRW regional unit; the most ML-heavy of the borderline-scope programmes.",
+      "url": "https://sc.informatik.rwth-aachen.de/en/?p=20366"
+    },
+    {
+      "program": "MSc Artificial Intelligence and Machine Learning",
+      "institution": "Technical University of Darmstadt",
+      "city": "Darmstadt",
+      "state": "Hesse",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No non-EU tuition found (semester contribution €352.68) and no fee proposals in Hesse, so risk is low.",
+      "research_level": "Strong",
+      "research_point": "Hosts hessian.AI's main centre, an ELLIS unit, DFKI collaboration and the UKP Lab (LLM-focused NLP under Iryna Gurevych).",
+      "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_334592.en.jsp"
+    },
+    {
+      "program": "MSc Computer Science (English-taught)",
+      "institution": "Technical University of Darmstadt",
+      "city": "Darmstadt",
+      "state": "Hesse",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No non-EU tuition found (semester contribution €352.68) and no fee proposals in Hesse, so risk is low.",
+      "research_level": "Strong",
+      "research_point": "Hosts hessian.AI's main centre, an ELLIS unit, DFKI collaboration and the UKP Lab (LLM-focused NLP under Iryna Gurevych).",
+      "url": "https://www.tu-darmstadt.de/studieren/studieninteressierte/bewerbung_zulassung_tu/bewerbung_master/artikel_details_de_en_334656.en.jsp"
+    },
+    {
+      "program": "MSc Computer Science (Autonomous Systems major)",
+      "institution": "University of Stuttgart",
+      "city": "Stuttgart",
+      "state": "Baden-Württemberg",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester (Baden-Württemberg state fee) plus about €170–200 contribution; the May 2026 coalition only promised to 'review' it.",
+      "research_level": "Strong",
+      "research_point": "Cyber Valley partner with Tübingen and MPI-IS and host of an ELLIS unit; the Autonomous Systems major covers ML, AI, decision making and robotics.",
+      "url": "https://www.uni-stuttgart.de/en/study/study-programs/program/Computer-Science-M.Sc./"
+    },
+    {
+      "program": "MSc Computational Linguistics",
+      "institution": "University of Stuttgart",
+      "city": "Stuttgart",
+      "state": "Baden-Württemberg",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester (Baden-Württemberg state fee) plus about €170–200 contribution; the May 2026 coalition only promised to 'review' it.",
+      "research_level": "Strong",
+      "research_point": "Run by the Institute for Natural Language Processing (IMS), with Stuttgart's ELLIS unit and Cyber Valley ties.",
+      "url": "https://www.uni-stuttgart.de/en/study/master-programs/computational-linguistics-m.sc./"
+    },
+    {
+      "program": "MSc Artificial Intelligence",
+      "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+      "city": "Erlangen",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "FAU charges newly enrolled non-EU students from SS 2027 (€1,000–6,000 per semester by programme; AI amount unpublished), plus a €100 application fee.",
+      "research_level": "Strong",
+      "research_point": "Andreas Maier's Pattern Recognition Lab (deep learning, medical imaging, generative AI in medicine), an ELLIS Unit Franconia partner, and co-runner of the AI in Biomedicine Elite Master.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7657"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "TU Dresden",
+      "city": "Dresden",
+      "state": "Saxony",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition now; Saxon law allows non-EU fees and a 2026 fee bill had a hearing, but universities don't charge and the AfD bill stalled: low–moderate risk.",
+      "research_level": "Strong",
+      "research_point": "Hosts ScaDS.AI Dresden/Leipzig, making it the east's AI research heavyweight; the notes did not confirm ScaDS.AI links specific to this master's.",
+      "url": "https://tu-dresden.de/ing/informatik/studium/studienangebot/master-studiengaenge/m-sc-computer-science/admission?set_language=en"
+    },
+    {
+      "program": "MSc Artificial Intelligence and Intelligent Systems",
+      "institution": "University of Bremen",
+      "city": "Bremen",
+      "state": "Bremen",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No non-EU tuition and no fee proposals found in Bremen, so risk is low; semester contribution roughly €330–430.",
+      "research_level": "Strong",
+      "research_point": "DFKI's Robotics Innovation Center has its seat in Bremen (lab since 2006), giving the programme direct proximity to a major DFKI department.",
+      "url": "http://www.uni-bremen.de/fileadmin/user_upload/sites/master/Summary-admission-requirements-Artificial-Intelligence-07-2023.pdf"
+    },
+    {
+      "program": "MSc Data and Computer Science",
+      "institution": "Heidelberg University",
+      "city": "Heidelberg",
+      "state": "Baden-Württemberg",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester for non-EU students plus about €170 administrative fee; Baden-Württemberg's coalition is only reviewing the fee.",
+      "research_level": "Strong",
+      "research_point": "Heidelberg hosts an ELLIS unit; the fully English programme sits in the Faculty of Mathematics and Computer Science.",
+      "url": "https://www.uni-heidelberg.de/en/study/all-subjects/computer-science/data-and-computer-science-master"
+    },
+    {
+      "program": "MSc Data Science (Mannheim Master in Data Science)",
+      "institution": "University of Mannheim",
+      "city": "Mannheim",
+      "state": "Baden-Württemberg",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester plus a €194 semester fee under Baden-Württemberg's state fee; the coalition is only reviewing it.",
+      "research_level": "Limited",
+      "research_point": "The notes describe Mannheim as a data-science and business-informatics school rather than a core-AI research hub, with no ELLIS unit listed.",
+      "url": "https://www.uni-mannheim.de/en/academics/before-your-studies/programs/mannheim-master-in-data-science/"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "RPTU Kaiserslautern-Landau",
+      "city": "Kaiserslautern",
+      "state": "Rhineland-Palatinate",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (only a €60 foreign-qualification assessment fee); Rhineland-Palatinate has no non-EU fee proposal, so risk is low.",
+      "research_level": "Strong",
+      "research_point": "DFKI is headquartered in Kaiserslautern, including Andreas Dengel's Smart Data & Knowledge Services department; Kaiserslautern is not an ELLIS site.",
+      "url": "https://applymsc.cs.rptu.de/"
+    },
+    {
+      "program": "MSc Cognitive Science",
+      "institution": "RPTU Kaiserslautern-Landau",
+      "city": "Kaiserslautern",
+      "state": "Rhineland-Palatinate",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (€350 social fee, €60 assessment fee); Rhineland-Palatinate has no non-EU fee proposal and abolished second-degree fees in 2025.",
+      "research_level": "Moderate",
+      "research_point": "DFKI headquarters is in Kaiserslautern, but the programme sits in the social-sciences Cognitive Neuroscience department.",
+      "url": "https://sowi.rptu.de/en/dpts/cognitive-neuroscience/cognitive-science/admission-requirements-and-application"
+    },
+    {
+      "program": "International MSc Computer Science (Complex & Intelligent Software Systems track)",
+      "institution": "University of Siegen",
+      "city": "Siegen",
+      "state": "North Rhine-Westphalia",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition or application fee (about €372 contribution); NRW's August 2026 higher-education law includes no non-EU fees, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "ML-focused ETI faculty and holder of one of eight DFG AI research units (Learning2Sense, seven professors, 2022).",
+      "url": "https://www.uni-siegen.de/eti-international-master-in-computer-science"
+    },
+    {
+      "program": "MSc Cognitive Science",
+      "institution": "Ruhr-Universität Bochum",
+      "city": "Bochum",
+      "state": "North Rhine-Westphalia",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €380 social contribution); NRW's new law in force since 4 Aug 2026 has no non-EU fees, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "Institut für Neuroinformatik ML groups (Asja Fischer, Tobias Glasmachers) and computational neuroscience (Sen Cheng), plus the RC Trust trustworthy-AI centre.",
+      "url": "https://studienangebot.ruhr-uni-bochum.de/en/node/594"
+    },
+    {
+      "program": "MSc Automation and Robotics",
+      "institution": "TU Dortmund University",
+      "city": "Dortmund",
+      "state": "North Rhine-Westphalia",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €320 semester fee); NRW's August 2026 law has no non-EU fees, so risk is low.",
+      "research_level": "Strong",
+      "research_point": "TU Dortmund co-runs the permanently funded Lamarr Institute and RC Trust, though this electrical-engineering programme may reach them only indirectly.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8996/"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "Philipps-Universität Marburg",
+      "city": "Marburg",
+      "state": "Hesse",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No non-EU tuition in Hesse and no fee proposals found, so future risk is low.",
+      "research_level": "Moderate",
+      "research_point": "hessian.AI professorships: Christin Seifert (explainable AI), Ralph Ewerth (multimodal ML) and Martin Becker.",
+      "url": "https://www.uni-marburg.de/en/studying/degree-programs/sciences/computer-science-msc"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "Philipps-Universität Marburg",
+      "city": "Marburg",
+      "state": "Hesse",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No non-EU tuition in Hesse and no fee proposals found, so future risk is low.",
+      "research_level": "Moderate",
+      "research_point": "hessian.AI professorships: Christin Seifert (explainable AI), Ralph Ewerth (multimodal ML) and Martin Becker.",
+      "url": "https://www.uni-marburg.de/en/studying/degree-programs/sciences/datasciencems"
+    },
+    {
+      "program": "MSc Language Science and Technology",
+      "institution": "Saarland University",
+      "city": "Saarbrücken",
+      "state": "Saarland",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (semester fee about €394 incl. Deutschlandticket); Saarland has no non-EU fee proposal, so risk is low.",
+      "research_level": "Strong",
+      "research_point": "Saarland Informatics Campus with DFKI, MPI-INF and MPI-SWS, an ELLIS unit, and LST chairs Koller, Klakow and Demberg; Michael Hahn holds an ERC grant.",
+      "url": "https://www.uni-saarland.de/en/study/programmes/master/lst.html"
+    },
+    {
+      "program": "MA Computational Linguistics (ISCL)",
+      "institution": "University of Tübingen",
+      "city": "Tübingen",
+      "state": "Baden-Württemberg",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester for non-EU students plus about €200 fees under Baden-Württemberg's state fee; the coalition is only reviewing it.",
+      "research_level": "Strong",
+      "research_point": "Tübingen hosts an ELLIS unit and the ELLIS Institute, the Tübingen AI Center with MPI-IS, and the Cyber Valley collaboration.",
+      "url": "https://uni-tuebingen.de/en/study/finding-a-course/degree-programs-available/detail/course/computational-linguistics-master/"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "University of Regensburg",
+      "city": "Regensburg",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition (about €200 student fee) now, but moderate risk: a CSU working group proposes a mandatory ≥€1,000/semester non-EU fee at Bavarian state institutions.",
+      "research_level": "Moderate",
+      "research_point": "New Faculty of Informatics & Data Science with 15 Hightech-Agenda professorships, a Human-Centred AI focus and a Chair of ML & Uncertainty Quantification.",
+      "url": "https://www.uni-regensburg.de/en/informatics-data-science/study/prospective-students/msc-data-science/application-admission"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "University of Regensburg",
+      "city": "Regensburg",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition now, but moderate risk: a CSU higher-education working group proposes a mandatory ≥€1,000/semester non-EU fee at all Bavarian state institutions (not yet a bill).",
+      "research_level": "Moderate",
+      "research_point": "New Faculty of Informatics & Data Science with 15 Hightech-Agenda professorships, a Human-Centred AI focus and a Chair of ML & Uncertainty Quantification.",
+      "url": "https://www.uni-regensburg.de/en/informatics-data-science/study/prospective-students/msc-computer-science/application-amp-admission"
+    },
+    {
+      "program": "MSc Computer Science (optional AI certificate)",
+      "institution": "University of Bayreuth",
+      "city": "Bayreuth",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition now, but moderate risk: a CSU higher-education working group proposes a mandatory ≥€1,000/semester non-EU fee at all Bavarian state institutions (not yet a bill).",
+      "research_level": "Moderate",
+      "research_point": "RAIS², Bayreuth's central AI research centre, opened in November 2024; optional 60-ECTS certificates in AI, Data Science or Robotics.",
+      "url": "https://www.uni-bayreuth.de/en/master/computer-science"
+    },
+    {
+      "program": "MSc Mathematics and Computer Science",
+      "institution": "University of Augsburg",
+      "city": "Augsburg",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition now, but moderate risk: a CSU higher-education working group proposes a mandatory ≥€1,000/semester non-EU fee at all Bavarian state institutions (not yet a bill).",
+      "research_level": "Moderate",
+      "research_point": "Elisabeth André's Chair for Human-Centered AI (Leibniz Prize 2021) works on intelligent user interfaces, virtual agents and social computing.",
+      "url": "https://www.uni-augsburg.de/en/studium/studienangebot/uebersicht/mathematics-and-computer-science-msc/"
+    },
+    {
+      "program": "MSc Artificial Intelligence & Extended Reality",
+      "institution": "Julius-Maximilians-Universität Würzburg (JMU)",
+      "city": "Würzburg",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition now, but moderate risk: a CSU higher-education working group proposes a mandatory ≥€1,000/semester non-EU fee at all Bavarian state institutions (not yet a bill).",
+      "research_level": "Strong",
+      "research_point": "Offered with CAIDAS (30 chairs, self-reported CSRankings AI top-10 in Germany) within the ELLIS Unit Franconia ecosystem.",
+      "url": "https://www.informatik.uni-wuerzburg.de/studium/studiengaenge/master-artificial-intelligence-extended-reality/"
+    },
+    {
+      "program": "MSc Artificial Intelligence & Robotics",
+      "institution": "University of Technology Nuremberg (UTN)",
+      "city": "Nuremberg",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition listed (€72 semester fee), but moderate risk: a CSU working group proposes a mandatory ≥€1,000/semester non-EU fee at Bavarian state institutions.",
+      "research_level": "Moderate",
+      "research_point": "New university still building its research groups; partner in the ELLIS Unit Franconia with Würzburg and FAU.",
+      "url": "https://utn.de/en/study/ai-robotics-en"
+    },
+    {
+      "program": "MSc/MA Human and Artificial Intelligence",
+      "institution": "University of Technology Nuremberg (UTN)",
+      "city": "Nuremberg",
+      "state": "Bavaria",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition listed (€72 semester fee), but moderate risk: a CSU working group proposes a mandatory ≥€1,000/semester non-EU fee at Bavarian state institutions.",
+      "research_level": "Moderate",
+      "research_point": "New university still building its research groups; partner in the ELLIS Unit Franconia with Würzburg and FAU.",
+      "url": "https://www.utn.de/en/study/human-and-artificial-intelligence/"
+    },
+    {
+      "program": "MSc Computer Science (Informatik)",
+      "institution": "Leibniz University Hannover",
+      "city": "Hannover",
+      "state": "Lower Saxony",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €440 semester contribution); Lower Saxony has no non-EU fee proposal and charges only long-term-study fees, so risk is low.",
+      "research_level": "Strong",
+      "research_point": "L3S Research Center (joint with TU Braunschweig) works on trustworthy AI, NLP, text mining, knowledge graphs and deep learning.",
+      "url": "https://www.uni-hannover.de/en/studium/studienangebot/info/studiengang/detail/computer-science-1"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "Technische Universität Braunschweig",
+      "city": "Braunschweig",
+      "state": "Lower Saxony",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (€472.50 semester contribution for WS 2026/27); Lower Saxony has no non-EU fee proposal, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "Institute of Artificial Intelligence (causal, trustworthy, interpretable ML), co-host of the L3S Research Center, plus robotics ML at the Institute for Robotics and Process Control.",
+      "url": "https://www.tu-braunschweig.de/en/data-science/prospectivestudents"
+    },
+    {
+      "program": "MSc Applied Data Science",
+      "institution": "University of Göttingen",
+      "city": "Göttingen",
+      "state": "Lower Saxony",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (€484.18 semester fee for WS 2026/27); Lower Saxony has no non-EU fee proposal, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "Campus Institute Data Science (CIDAS) and KISSKI, one of four BMBF-funded AI service centres (since November 2022).",
+      "url": "https://www.uni-goettingen.de/en/applied+data+science+%28m.sc.%29+/643211.html"
+    },
+    {
+      "program": "MSc Applied Computer Science",
+      "institution": "University of Göttingen",
+      "city": "Göttingen",
+      "state": "Lower Saxony",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (€484.18 semester fee for WS 2026/27); Lower Saxony has no non-EU fee proposal, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "Campus Institute Data Science (CIDAS) and KISSKI, one of four BMBF-funded AI service centres (since November 2022).",
+      "url": "https://uni-goettingen.de/en/applied+computer+science+m.+sc./619499.html"
+    },
+    {
+      "program": "MSc Data Science and Machine Learning",
+      "institution": "Carl von Ossietzky University of Oldenburg",
+      "city": "Oldenburg",
+      "state": "Lower Saxony",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (€457.90 semester contribution, same for non-EU students); Lower Saxony has no fee proposal, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "DFKI Niedersachsen has a permanent Oldenburg site (since July 2022); specialisations include ML theory, ML in medicine and speech/hearing.",
+      "url": "https://uol.de/en/dsml"
+    },
+    {
+      "program": "MSc Data Analytics",
+      "institution": "University of Hildesheim",
+      "city": "Hildesheim",
+      "state": "Lower Saxony",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (€439.85 semester fee); Lower Saxony has no non-EU fee proposal, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "Hosted by ISMLL, the Information Systems and Machine Learning Lab; the notes place Hildesheim in the region's third research tier.",
+      "url": "https://www.ismll.uni-hildesheim.de/da/index_en.html"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "Kiel University (CAU)",
+      "city": "Kiel",
+      "state": "Schleswig-Holstein",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (€381 semester fee plus €55 one-time registration); Schleswig-Holstein has no non-EU fee proposal, only a new €60 administrative fee.",
+      "research_level": "Moderate",
+      "research_point": "KI@CAU Datencampus Kiel applies AI and data science across disciplines, alongside DFG research unit FOR 5495 on process mining.",
+      "url": "https://www.uni-kiel.de/en/tf/study/ma-computer-science"
+    },
+    {
+      "program": "MSc Robotics and Autonomous Systems",
+      "institution": "University of Lübeck",
+      "city": "Lübeck",
+      "state": "Schleswig-Holstein",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (semester fee about €400–440 incl. a new €60 administrative fee); Schleswig-Holstein has no non-EU tuition proposal, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "DFKI Lübeck lab (medical AI) is co-located with the Institute of Robotics and Cognitive Systems, linked to the Center for AI Lübeck (ZKIL).",
+      "url": "https://www2.uni-luebeck.de/en/study-program/technology/robotics-and-autonomous-systems/masters-degree-program-robotics-and-autonomous-systems/"
+    },
+    {
+      "program": "MSc Data and Knowledge Engineering",
+      "institution": "Otto von Guericke University Magdeburg (OVGU)",
+      "city": "Magdeburg",
+      "state": "Saxony-Anhalt",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Moderate",
+      "fee_point": "No tuition (€329.30 semester fee), but moderate risk: AfD won 43.8% in September 2026, no government is formed, and AfD fee bills circulate in neighbouring states.",
+      "research_level": "Moderate",
+      "research_point": "OVGU Artificial Intelligence Lab (Prof. Stober) and the Data and Knowledge Engineering group; no DFKI or ELLIS presence found.",
+      "url": "https://ovgu.de/en/-p-17625"
+    },
+    {
+      "program": "MSc Research in Computer & Systems Engineering",
+      "institution": "Technische Universität Ilmenau",
+      "city": "Ilmenau",
+      "state": "Thuringia",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €320 contribution); Thuringia's AfD fee bill was refused committee referral in May 2026, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "Neuroinformatics & Cognitive Robotics Lab (Prof. Groß; deep learning, RL, HRI at ICRA/IROS), an associated partner of the Robotics Institute Germany.",
+      "url": "https://www.tu-ilmenau.de/en/study/before-the-study/range-of-courses/master/research-in-computer-systems-engineering-msc"
+    },
+    {
+      "program": "MSc Computer Science for Digital Media",
+      "institution": "Bauhaus-Universität Weimar",
+      "city": "Weimar",
+      "state": "Thuringia",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €338 semester contribution); Thuringia's AfD fee bill was refused committee referral in May 2026, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "Webis group (Prof. Stein) is internationally visible in NLP and IR, running the PAN shared tasks, the ChatNoir search engine and the TIRA platform.",
+      "url": "https://www.uni-weimar.de/de/medien/studium/computer-science-for-digital-media-msc/application/"
+    },
+    {
+      "program": "MSc Artificial Intelligence (research-oriented)",
+      "institution": "BTU Cottbus-Senftenberg",
+      "city": "Cottbus",
+      "state": "Brandenburg",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No non-EU tuition and no fee proposals found in Brandenburg, so risk is low; semester fee about €240–330 (sources conflict).",
+      "research_level": "Limited",
+      "research_point": "The notes found no established AI research context at BTU and place it in the region's lowest research tier.",
+      "url": "https://www.b-tu.de/en/artificial-intelligence-ms/faq"
+    },
+    {
+      "program": "MSc Cognitive Systems: Language, Learning and Reasoning",
+      "institution": "University of Potsdam",
+      "city": "Potsdam",
+      "state": "Brandenburg",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (semester fee about €292); Brandenburg has no non-EU fee proposal, so risk is low.",
+      "research_level": "Strong",
+      "research_point": "ELLIS Unit Potsdam (with HPI and the RKI AI-in-health centre) covers scalable, causal and explainable AI; the programme combines computational linguistics, ML and reasoning.",
+      "url": "https://uni-potsdam.de/en/studium/what-to-study/master/cognitive-systems"
+    },
+    {
+      "program": "MSc Cognitive Science",
+      "institution": "University of Potsdam",
+      "city": "Potsdam",
+      "state": "Brandenburg",
+      "type": "University",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (semester fee about €292); Brandenburg has no non-EU fee proposal, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "ELLIS Unit Potsdam with HPI focuses on AI for health and sustainability, but this programme is psychology- and neuroscience-oriented, with NLP and Bayesian electives.",
+      "url": "https://www.uni-potsdam.de/en/studium/what-to-study/master/cognitive-science"
+    },
+    {
+      "program": "MSc Machine Learning and Data Analytics",
+      "institution": "Aalen University of Applied Sciences",
+      "city": "Aalen",
+      "state": "Baden-Württemberg",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester plus a €170–180 semester fee under Baden-Württemberg's state fee; nothing beyond the coalition's review is announced.",
+      "research_level": "Limited",
+      "research_point": "Teaching-focused, with a Data-Centered Machine Learning Lab and a Database Systems and Big Data Lab (notes rate it Limited–Moderate).",
+      "url": "https://www.hs-aalen.de/en/study-programmes/computer-science-artificial-intelligence/master/machine-learning-and-data-analytics/"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "Aalen University of Applied Sciences",
+      "city": "Aalen",
+      "state": "Baden-Württemberg",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester plus about €170 semester fee under Baden-Württemberg's state fee; the coalition is only reviewing it.",
+      "research_level": "Limited",
+      "research_point": "Teaching-focused UAS; the notes name only Aalen's ML and big-data teaching labs, no research institute.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11240/"
+    },
+    {
+      "program": "MSc Industrial Artificial Intelligence",
+      "institution": "Albstadt-Sigmaringen University",
+      "city": "Albstadt",
+      "state": "Baden-Württemberg",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already €1,500 per semester plus about €180 under Baden-Württemberg's state fee; the May 2026 coalition is only reviewing it.",
+      "research_level": "Limited",
+      "research_point": "Teaching-focused UAS; the notes found no AI institute behind its AI and Data Engineering specialisation.",
+      "url": "https://www.hs-albsig.de/studienangebot/masterstudiengaenge/industrial-artificial-intelligence/"
+    },
+    {
+      "program": "MSc Intelligent Systems",
+      "institution": "Technische Hochschule Ulm (THU)",
+      "city": "Ulm",
+      "state": "Baden-Württemberg",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "As a Baden-Württemberg state institution it already charges non-EU students €1,500 per semester; the coalition is only reviewing the fee.",
+      "research_level": "Limited",
+      "research_point": "Applied, three-semester UAS programme; the notes name no AI research institute at THU.",
+      "url": "https://www.thu.de/en/studies/study-programs/masters-degree-programs/intelligent-systems"
+    },
+    {
+      "program": "MSc Artificial Intelligence",
+      "institution": "Technische Hochschule Ingolstadt (THI)",
+      "city": "Ingolstadt",
+      "state": "Bavaria",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already charges non-EU master's students €1,200 per semester (since SS 2026) plus about €82 fees; a mandatory Bavarian rule could raise fees further.",
+      "research_level": "Limited",
+      "research_point": "Applied three-semester, 90-ECTS UAS programme; the notes call THI less research-oriented and name no AI institute.",
+      "url": "https://www.thi.de/informatik/studiengaenge/artificial-intelligence-msc"
+    },
+    {
+      "program": "MEng AI Engineering of Autonomous Systems",
+      "institution": "Technische Hochschule Ingolstadt (THI)",
+      "city": "Ingolstadt",
+      "state": "Bavaria",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already charges non-EU master's students €1,200 per semester (since SS 2026) plus about €82 fees; a mandatory Bavarian rule could raise fees further.",
+      "research_level": "Limited",
+      "research_point": "Applied three-semester, 90-ECTS UAS programme; the notes call THI less research-oriented and name no AI institute.",
+      "url": "https://www.thi.de/en/studies/degree-programmes/details/ai-engineering-of-autonomous-systems-meng/"
+    },
+    {
+      "program": "Master's Intelligent Aerial Systems",
+      "institution": "Technische Hochschule Ingolstadt (THI)",
+      "city": "Ingolstadt",
+      "state": "Bavaria",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already charges non-EU master's students €1,200 per semester (since SS 2026) plus €82; a mandatory Bavarian rule could raise fees further.",
+      "research_level": "Limited",
+      "research_point": "Applied UAS programme; the notes rate THI research Moderate only by reference to earlier notes, which call it less research-oriented and name no institute.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/11040/"
+    },
+    {
+      "program": "MSc Artificial Intelligence and Data Science",
+      "institution": "Deggendorf Institute of Technology (TH Deggendorf)",
+      "city": "Deggendorf",
+      "state": "Bavaria",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already charges a €500/semester non-EU service fee (since WS 2025/26) plus a €60 application fee; a mandatory Bavarian ≥€1,000 rule could raise it.",
+      "research_level": "Moderate",
+      "research_point": "Notes rate DIT Moderate for a UAS, citing technology-campus labs; the second semester is spent at the University of South Bohemia.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7124"
+    },
+    {
+      "program": "MSc Applied Computer Science",
+      "institution": "Deggendorf Institute of Technology (TH Deggendorf)",
+      "city": "Deggendorf",
+      "state": "Bavaria",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already charges a €500/semester non-EU service fee (since WS 2025/26) plus a €60 application fee; a mandatory Bavarian ≥€1,000 rule could raise it.",
+      "research_level": "Moderate",
+      "research_point": "Notes rate DIT Moderate for a UAS, citing research-oriented teaching in labs on its technology campuses.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/4870/"
+    },
+    {
+      "program": "MEng Autonomous Driving",
+      "institution": "Coburg University of Applied Sciences",
+      "city": "Kronach",
+      "state": "Bavaria",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Already charging",
+      "fee_point": "Already charges €1,500 per semester (since SS 2025, one of six fee programmes) plus €109; earlier enrolees were exempted.",
+      "research_level": "Limited",
+      "research_point": "Industry-linked rather than research-led (Valeo and Motherson offer student jobs); no AI institute named.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9016/"
+    },
+    {
+      "program": "MSc Digital Sciences",
+      "institution": "TH Köln (University of Applied Sciences)",
+      "city": "Gummersbach",
+      "state": "North Rhine-Westphalia",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €353 semester fee); NRW's August 2026 higher-education law has no non-EU fees, so risk is low.",
+      "research_level": "Limited",
+      "research_point": "The notes rate it Limited–Moderate and could not verify a named AI research institute.",
+      "url": "https://www.th-koeln.de/en/academics/digital-sciences-masters-program--how-to-apply_84162.php"
+    },
+    {
+      "program": "MSc Data Science (Research Master's)",
+      "institution": "Hochschule Bielefeld (HSBI)",
+      "city": "Gütersloh",
+      "state": "North Rhine-Westphalia",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "No tuition (about €230 semester fee); NRW's new higher-education law (in force 4 Aug 2026) introduced no non-EU fees, so risk is low.",
+      "research_level": "Moderate",
+      "research_point": "Student projects tie to the EFRE/NRW-funded CfADS research centre and Fraunhofer ISST, including work on generative models and AI agents.",
+      "url": "https://www.hsbi.de/en/academics/academic-programs/data-science"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "Berliner Hochschule für Technik (BHT)",
+      "city": "Berlin",
+      "state": "Berlin",
+      "type": "University of Applied Sciences",
+      "tier": "Realistic",
+      "fee_risk_level": "Low",
+      "fee_point": "Only the semester ticket is charged; Berlin has no non-EU tuition proposal, so risk is low.",
+      "research_level": "Limited",
+      "research_point": "The notes did not verify any AI research centre at BHT; it is an applied, teaching-focused programme.",
+      "url": "https://www.bht-berlin.de/m-ds"
+    }
+  ],
+  "borderline": [
+    {
+      "program": "MSc Data Science",
+      "institution": "TU Dortmund University",
+      "state": "North Rhine-Westphalia",
+      "reason": "Admission-free, but needs ≥8 ECTS statistics with 'no exceptions'; Probability & Statistics is ≈5.4 ECTS, so it passes only if Intro to Data Science is counted.",
+      "url": "https://statistik.tu-dortmund.de/en/studies/degrees/data-science-msc/admission/"
+    },
+    {
+      "program": "MSc Mobile Robotics",
+      "institution": "University of Bonn",
+      "state": "North Rhine-Westphalia",
+      "reason": "Hard minimum grade 2.0 (modified Bavarian); 2.065 passes only if Bonn truncates or uses Nmin 1.0; GRE, IELTS 7 and credit rules otherwise met.",
+      "url": "https://www.moro.uni-bonn.de/apply"
+    },
+    {
+      "program": "MSc Data Science (Mathematical and Computational Data Science track)",
+      "institution": "University of Münster",
+      "state": "North Rhine-Westphalia",
+      "reason": "Hard rules met, but admission is to a 'very small number of places' each semester, early offers go only to top candidates, and criteria are unpublished.",
+      "url": "https://www.uni-muenster.de/datascience/"
+    },
+    {
+      "program": "MSc Intelligent Interactive Systems",
+      "institution": "Bielefeld University",
+      "state": "North Rhine-Westphalia",
+      "reason": "Grade ≤2.7 met, but requires 30 ECTS of ML/AI/robotics methods versus ≈21.6 ECTS on the transcript; the English branch is only about 60% English.",
+      "url": "http://www.uni-bielefeld.de/fakultaeten/technische-fakultaet/studium/master/iisy/"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "Trier University",
+      "state": "Rhineland-Palatinate",
+      "reason": "Regular admission needs ≤1.7; grades 1.8–2.2 are decided case by case, so the outcome depends on whether Trier converts to 1.7 or 2.07.",
+      "url": "https://www.datascience.uni-trier.de"
+    },
+    {
+      "program": "MSc Natural Language Processing",
+      "institution": "Trier University",
+      "state": "Rhineland-Palatinate",
+      "reason": "Admission-free, but CS graduates need ≥20 credits in linguistics/media/communication classes; one NLP course (≈5.4 ECTS) likely falls short unless other courses are accepted.",
+      "url": "https://www.uni-trier.de/en/universitaet/fachbereiche-faecher/fachbereich-ii/faecher/computerlinguistik-und-digital-humanities/studium/studienangebot/natural-language-processing-master"
+    },
+    {
+      "program": "MSc Human-Centred Artificial Intelligence",
+      "institution": "University of Regensburg",
+      "state": "Bavaria",
+      "reason": "Needs ≥18 CP NLP/information retrieval and ≥12 CP empirical research; NLP ≈5.4 ECTS and statistics ≈9–11 ECTS likely fall short (newer notes split Realistic vs Reach).",
+      "url": "https://www.uni-regensburg.de/en/informatics-data-science/study/prospective-students/msc-human-centred-ai"
+    },
+    {
+      "program": "MSc Social and Economic Data Science",
+      "institution": "University of Konstanz",
+      "state": "Baden-Württemberg",
+      "reason": "Admission-restricted, and whether economics or social-science credits are required was never verified; the programme leans to computational social science.",
+      "url": "https://polver.uni-konstanz.de/en/studium/master/master-social-and-economic-data-science/how-to-apply"
+    },
+    {
+      "program": "MSc Embedded Systems Engineering (AI concentration)",
+      "institution": "University of Freiburg",
+      "state": "Baden-Württemberg",
+      "reason": "The AI concentration fits, but admission expects prior physics and electrical-engineering knowledge that a pure CS transcript lacks.",
+      "url": "https://www.tf.uni-freiburg.de/ese"
+    },
+    {
+      "program": "MSc Cognitive Science",
+      "institution": "Osnabrück University",
+      "state": "Lower Saxony",
+      "reason": "Admission-free, but an older page cited a 2.0 minimum grade (status unverified) and two cognitive-science sub-fields must be shown case by case.",
+      "url": "https://www.uni-osnabrueck.de/en/studying/our-study-programs/study-programs-from-a-z/cognitive-science-master-of-science"
+    },
+    {
+      "program": "MSc Computer Science",
+      "institution": "TU Clausthal",
+      "state": "Lower Saxony",
+      "reason": "No selection and an AI specialisation, but the programme is bilingual German/English and completion entirely in English is unconfirmed.",
+      "url": "https://www.studiengaenge.tu-clausthal.de/en/study-at-the-tu-clausthal/masters-programs/computer-science-master"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "University of Greifswald",
+      "state": "Mecklenburg-Western Pomerania",
+      "reason": "Open admission and English-taught, but the page also lists German DSH-1 (B2) with an unexplained asterisk; eligible only if that is waived.",
+      "url": "https://uni-greifswald.de/en/study/prior-to-studies/study-opportunities/courses-and-degrees/d/data-science"
+    },
+    {
+      "program": "MSc Artificial Intelligence and Data Science (successor to Management & Data Science)",
+      "institution": "Leuphana University Lüneburg",
+      "state": "Lower Saxony",
+      "reason": "Management & Data Science is being replaced from WS 2027/28 by a new AI & Data Science master's whose rules and curriculum are unpublished.",
+      "url": "https://www.leuphana.de/en/graduate-school/masters-programmes/management-data-science.html"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "University of Potsdam",
+      "state": "Brandenburg",
+      "reason": "Requires German A1; with Q168 (top GRE band, weighted 49%) the ranking in the 20% foreign quota otherwise looks competitive.",
+      "url": "https://uni-potsdam.de/fileadmin01/projects/studium/docs/03_studium_konkret/07_rechtsgrundlagen/studienordnungen/ZulO_Data_Science_AES_EN.pdf"
+    },
+    {
+      "program": "MSc Data Science",
+      "institution": "Hochschule Fulda (University of Applied Sciences)",
+      "state": "Hesse",
+      "reason": "Open admission and grade ≤2.5 met, but German A2 must be proven, apparently by application.",
+      "url": "https://www.hs-fulda.de/mscds"
+    },
+    {
+      "program": "MSc Artificial Intelligence for Industrial Applications",
+      "institution": "OTH Amberg-Weiden (University of Applied Sciences)",
+      "state": "Bavaria",
+      "reason": "CS degrees eligible, but requires German A2 plus an online CS and maths aptitude test; €500 non-EU service fee already charged.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8977/"
+    },
+    {
+      "program": "MSc Artificial Intelligence and Data Analytics",
+      "institution": "Neu-Ulm University of Applied Sciences (HNU)",
+      "state": "Bavaria",
+      "reason": "GRE floors (153/153/4.0) met, but needs German A2 by enrolment and prior credits in IT management and business administration (or oral exams).",
+      "url": "https://www.hnu.de/en/studies/degree-programmes/masters-programmes/artificial-intelligence-and-data-analytics-msc"
+    },
+    {
+      "program": "MSc Artificial Intelligence and Health Informatics",
+      "institution": "Neu-Ulm University of Applied Sciences (HNU)",
+      "state": "Bavaria",
+      "reason": "Unrestricted admission, but requires German A2 and a GRE whose minimum score is unconfirmed.",
+      "url": "https://www.hnu.de/en/studies/degree-programmes/masters-programmes/artificial-intelligence-and-health-informatics-msc"
+    },
+    {
+      "program": "MSc Computer Science (Informatik)",
+      "institution": "University of Augsburg",
+      "state": "Bavaria",
+      "reason": "Open admission (≤2.70) with AI and ML as core areas, but the English route requires English B2 plus German A2.",
+      "url": "https://www.uni-augsburg.de/en/studium/studienangebot/uebersicht/computer-science-msc/"
+    },
+    {
+      "program": "MSc Applied Artificial Intelligence",
+      "institution": "Heilbronn University of Applied Sciences",
+      "state": "Baden-Württemberg",
+      "reason": "English three-semester applied AI master's; admission rules, selection and deadline were never retrieved, so the earlier 'Safe (likely)' is unsupported.",
+      "url": "https://www.hs-heilbronn.de/en/applied-artificial-intelligence-master"
+    },
+    {
+      "program": "MSc Digital Health",
+      "institution": "Hasso Plattner Institute / University of Potsdam",
+      "state": "Brandenburg",
+      "reason": "Not AI-focused (digital health); HPI admission is selective and restricted, and selection rules and the 2027 deadline were not retrieved.",
+      "url": "https://www.hpi.de/en/studies/before-your-studies/degree-programs/master.html"
+    },
+    {
+      "program": "MSc International Software Systems Science",
+      "institution": "University of Bamberg",
+      "state": "Bavaria",
+      "reason": "Not AI-focused (software systems); GRE now met, but the minimum grade is 2.0 (one listing says 2.7), right at the applicant's 2.065.",
+      "url": "https://uni-bamberg.de/en/ma-isosysc/admission"
+    },
+    {
+      "program": "MSc Global Software Development",
+      "institution": "Hochschule Fulda (University of Applied Sciences)",
+      "state": "Hesse",
+      "reason": "Not AI-focused (software development); grade ≤2.5 met, but German A1 is required.",
+      "url": "https://www.hs-fulda.de/en/studyprogramme/global-software-development-msc"
+    },
+    {
+      "program": "MEng Internet of Things and Smart Systems",
+      "institution": "West Saxon University of Applied Sciences Zwickau",
+      "state": "Saxony",
+      "reason": "Not AI-focused (IoT); requires German A1 and has a locally restricted intake with a possible interview.",
+      "url": "https://www.whz.de/studium/studieninteressenten/studienangebot/internet-of-things-and-smart-systems-master/"
+    }
+  ],
+  "deadline_too_soon": [
+    {
+      "program": "MSc Computer Science",
+      "institution": "Ruhr-Universität Bochum",
+      "state": "North Rhine-Westphalia",
+      "reason": "WS 2027/28 non-EU deadline is 15 Dec 2026 with IELTS 7.0 needed at submission, and there is no non-EU summer intake.",
+      "url": "https://informatik.rub.de/en/studies/application/msc-cs/"
+    },
+    {
+      "program": "MEng Intelligent & Autonomous Systems",
+      "institution": "TH Nürnberg Georg Simon Ohm",
+      "state": "Bavaria",
+      "reason": "Summer intake only (no WS 2027/28 start); the SS 2027 window closes 15 Jan 2027 and needs a VPD, so the realistic intake is SS 2028; German A1 required.",
+      "url": "https://www.th-nuernberg.de/studiengang/intelligent-autonomous-systems-meng/"
+    },
+    {
+      "program": "MSc Artificial Intelligence and Robotics",
+      "institution": "Hof University of Applied Sciences",
+      "state": "Bavaria",
+      "reason": "Summer intake only; the non-EU SS 2027 window closes 30 Nov 2026 and needs a VPD, so the next chance is SS 2028 (apply Nov 2027); German A1 required.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/8518/"
+    },
+    {
+      "program": "MSc Artificial Intelligence",
+      "institution": "Technical University of Applied Sciences Würzburg-Schweinfurt (THWS)",
+      "state": "Bavaria",
+      "reason": "Summer intake only; the SS 2027 window closes 15 Dec 2026 and needs a VPD; the ≤2.0 grade rule is also borderline for 2.065.",
+      "url": "https://mai.thws.de/en/prospective-students/application"
+    },
+    {
+      "program": "MSc High Performance Computing / Quantum Computing",
+      "institution": "Deggendorf Institute of Technology (TH Deggendorf)",
+      "state": "Bavaria",
+      "reason": "Not AI-focused (HPC/quantum); summer intake only with a 15 Oct–1 Dec 2026 window, so the realistic start is SS 2028.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/7744/"
+    },
+    {
+      "program": "MEng Automotive Software Engineering",
+      "institution": "Deggendorf Institute of Technology (TH Deggendorf)",
+      "state": "Bavaria",
+      "reason": "Not AI-focused (automotive software); summer intake only and the 15 Oct–15 Nov 2026 window has passed, so the realistic start is SS 2028.",
+      "url": "https://www2.daad.de/deutschland/studienangebote/international-programmes/en/detail/9841/"
+    }
+  ],
+  "not_ai_focused": [
+    {
+      "program": "MSc Software Systems Engineering",
+      "institution": "RWTH Aachen University",
+      "state": "North Rhine-Westphalia",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Human Computer Interaction",
+      "institution": "University of Siegen",
+      "state": "North Rhine-Westphalia",
+      "tier": "Safe"
+    },
+    {
+      "program": "EMINENT – European Master in Embedded Intelligence Nanosystems Engineering",
+      "institution": "University of Siegen",
+      "state": "North Rhine-Westphalia",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Game Technologies",
+      "institution": "Hochschule Bonn-Rhein-Sieg (H-BRS)",
+      "state": "North Rhine-Westphalia",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Information Engineering and Computer Science",
+      "institution": "Rhine-Waal University of Applied Sciences",
+      "state": "North Rhine-Westphalia",
+      "tier": "Realistic"
+    },
+    {
+      "program": "Master's in Digital Transformation",
+      "institution": "FH Dortmund",
+      "state": "North Rhine-Westphalia",
+      "tier": "Realistic"
+    },
+    {
+      "program": "Master's in Embedded Systems Engineering",
+      "institution": "FH Dortmund",
+      "state": "North Rhine-Westphalia",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Information Systems",
+      "institution": "FH Aachen",
+      "state": "North Rhine-Westphalia",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc IT Security",
+      "institution": "Technical University of Darmstadt",
+      "state": "Hesse",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Applied Statistics",
+      "institution": "Trier University",
+      "state": "Rhineland-Palatinate",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Media Informatics",
+      "institution": "Saarland University",
+      "state": "Saarland",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Quantum Information Theory",
+      "institution": "Saarland University",
+      "state": "Saarland",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Neural Engineering",
+      "institution": "htw saar (Saarland University of Applied Sciences)",
+      "state": "Saarland",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Media Informatics",
+      "institution": "University of Regensburg",
+      "state": "Bavaria",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Information Systems",
+      "institution": "University of Passau",
+      "state": "Bavaria",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Philosophy & Computer Science",
+      "institution": "University of Bayreuth",
+      "state": "Bavaria",
+      "tier": "Safe"
+    },
+    {
+      "program": "MSc Medical Engineering",
+      "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+      "state": "Bavaria",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Computational Engineering",
+      "institution": "Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU)",
+      "state": "Bavaria",
+      "tier": "Safe"
+    },
+    {
+      "program": "MSc Life Science Informatics",
+      "institution": "Deggendorf Institute of Technology (TH Deggendorf)",
+      "state": "Bavaria",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Medical Informatics",
+      "institution": "University of Tübingen",
+      "state": "Baden-Württemberg",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Bioinformatics",
+      "institution": "University of Tübingen",
+      "state": "Baden-Württemberg",
+      "tier": "Safe"
+    },
+    {
+      "program": "MSc Information Technology (INFOTECH)",
+      "institution": "University of Stuttgart",
+      "state": "Baden-Württemberg",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Software Engineering",
+      "institution": "Heilbronn University of Applied Sciences",
+      "state": "Baden-Württemberg",
+      "tier": "Safe"
+    },
+    {
+      "program": "MSc Software Technology",
+      "institution": "Stuttgart University of Applied Sciences (HfT Stuttgart)",
+      "state": "Baden-Württemberg",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Enterprise and IT Security",
+      "institution": "Offenburg University of Applied Sciences",
+      "state": "Baden-Württemberg",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Computational Modeling and Simulation",
+      "institution": "TU Dresden",
+      "state": "Saxony",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Web Engineering",
+      "institution": "Chemnitz University of Technology",
+      "state": "Saxony",
+      "tier": "Safe"
+    },
+    {
+      "program": "MSc Automotive Software Engineering",
+      "institution": "Chemnitz University of Technology",
+      "state": "Saxony",
+      "tier": "Safe"
+    },
+    {
+      "program": "MSc Digital Engineering",
+      "institution": "Otto von Guericke University Magdeburg (OVGU)",
+      "state": "Saxony-Anhalt",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Digital Engineering",
+      "institution": "Bauhaus-Universität Weimar",
+      "state": "Thuringia",
+      "tier": "Realistic"
+    },
+    {
+      "program": "MSc Software Engineering",
+      "institution": "University of Applied Sciences Erfurt",
+      "state": "Thuringia",
+      "tier": "Safe"
+    },
+    {
+      "program": "MSc Computer Engineering for IoT Systems",
+      "institution": "Nordhausen University of Applied Sciences",
+      "state": "Thuringia",
+      "tier": "Safe"
+    },
+    {
+      "program": "MSc Engineering of Socio-Technical Systems",
+      "institution": "Carl von Ossietzky University of Oldenburg",
+      "state": "Lower Saxony",
+      "tier": "Realistic"
+    },
+    {
+      "program": "Master's in Industrial Informatics",
+      "institution": "Hochschule Emden/Leer",
+      "state": "Lower Saxony",
+      "tier": "Safe"
+    },
+    {
+      "program": "MSc Cyber Security",
+      "institution": "BTU Cottbus-Senftenberg",
+      "state": "Brandenburg",
+      "tier": "Safe"
+    }
+  ]
+}
